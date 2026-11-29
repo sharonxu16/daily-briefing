@@ -1,21 +1,22 @@
-# Macro State — Last updated: 2026-11-28
+# Macro State — Last updated: 2026-11-29
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Middle East blockade enforcement** — Status: Acceleration; Iran double-tapping vessels and oil weekly gain harden Hormuz chokepoint risk; next trigger further double-tap attacks or formal convoy rerouting.
-- **Taiwan Strait election risk** — Status: New; China military pressure during local elections raises TWD risk premium; next trigger election outcome and PLA posture.
-- **China domestic easing/soft demand** — Status: New; PBOC penalty-pricing shift and import logistics contraction signal easier credit and soft demand; next trigger November PMI or credit data.
-- **Trade friction widening** — Status: Acceleration; EU opens SAF antidumping probe into China and Singapore and tariffs persist; next trigger probe details and China/Singapore response.
+- **Taiwan Strait election risk** — Status: Confirmation; mixed local results sustain cross-strait risk premium into 2028; next trigger PLA posture or Beijing response to KMT losses.
+- **Middle East blockade enforcement** — Status: Acceleration; drone-linked Kuwait strike and rial near 3M widen conflict beyond Hormuz; next trigger further Kuwait/Gulf escalation or supply forecast revisions.
+- **China RMB internationalisation** — Status: Confirmation; dim sum bonds make yuan largest HK listing currency; next trigger November PMI/credit data or further issuance guidance.
+- **Trade friction widening** — Status: Confirmation; EU SAF probe into China escalates biofuel dispute; next trigger probe scope and China/Singapore response.
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Hormuz double-tap attacks or commercial convoy clearing without contact.
-- Taiwan election result and any PLA activity in next 24-48h.
-- Beijing November PMI or PBOC credit easing signals.
+- PLA activity or Beijing response to KMT Hsinchu/Taichung losses in 24-72h.
+- Repeat Iranian drone strike in Kuwait/Gulf or de-escalation signal.
+- IEA/CNBC oil surplus forecast revisions after Kuwait escalation.
+- November China PMI/credit data or further dim sum issuance guidance.
 - EU SAF antidumping probe scope and China/Singapore policy response.
-- India gold-loan stress as bullion prices stabilize or slide further.
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will Iranian double-tapping shift from strait deterrence to broad freight and insurance repricing?
-- Will Taiwan election outcome escalate or de-escalate cross-strait military pressure?
-- Will PBOC penalty-pricing shift broaden into formal easing signals?
+- Will Iranian drone strikes broaden beyond Hormuz into Gulf oil infrastructure or freight insurance repricing?
+- Will mixed Taiwan local results push DPP toward harder or softer cross-strait posture before 2028?
+- Will dim sum bond growth reflect durable offshore RMB demand or temporary rate arbitrage?
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- `6` vessels double-tapped in past two months; FT; Hormuz deterrence intensity gauge.
-- `0.6%` China import logistics Jan-Oct contraction; BBG; domestic demand gauge.
-- `$247 billion` India gold-loan sector; BBG; bullion collateral stress gauge.
+- `42%` share of HK listed bond issuance from dim sum bonds vs `30%` USD; SCMP; RMB internationalisation gauge.
+- `342 billion yuan` (US$51 billion) dim sum issuance first 10 months; SCMP; offshore yuan supply/demand gauge.
+- `3 million` rial per US dollar near-level; Investing Forex; Iran sanctions/blockade stress gauge.
+- `25%` Zimbabwe policy rate after cut; BBG; frontier EM yield gauge.
