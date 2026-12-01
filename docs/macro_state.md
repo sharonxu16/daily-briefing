@@ -1,26 +1,26 @@
 # Macro State — Last updated: 2026-12-01
 
 ## Active Narratives (max 4)
-- **Hormuz blockade and oil supply gap** - Status: Acceleration; third tanker mine, rial past `3mn`, US SPR lowest since 1982, Russia fuel imports; next trigger shuttle disruption or US/Saudi response.
-- **US-China trade truce deterioration** - Status: Acceleration; new tariffs, US business-risk advisory, lame-duck China bills; next trigger Nvidia Huang testimony and NDAA passage.
-- **G3 hawkish rates repricing** - Status: New; Treasuries fall, dollar strongest month since July 2025, 2027 rate paths moved up; next trigger US labor data and Fed.
-- **Asia equity rescue backstop** - Status: Fading; stock rescue efforts face questions over staying power; next trigger KOSPI/CSI follow-through.
+- **Hormuz blockade and oil supply gap** — Status: Acceleration; tugboat fleet attacked, Houthis hit Riyadh and Saudi gas station, oil gains over `$1` while Rystad warns 2027 glut; next trigger US/Saudi response or further sea-lane strikes.
+- **G3 hawkish rates repricing** — Status: Acceleration; BOJ officials see high chance December hike, dollar holds near `20-month high` into US labor data; next trigger US JOLTS/payrolls and BOJ guidance.
+- **China tech and capital outflow controls** — Status: New; robot export controls, tougher outbound investment rules, cross-border gambling crackdown hit Macau and robotics; next trigger expanded entity list or CNH pressure.
+- **AI export cycle / Korea chip boom** — Status: New; South Korea exports more than double, chip shipments surge `265%`, annual exports at `$1tn`; next trigger AI demand data and KOSPI.
 
 ## Watchpoints (max 5)
-- Further Hormuz mine strikes or shuttle fleet disruption; US/Saudi response to Pakistan deployment.
-- Nvidia Huang testimony and NDAA passage before Dec 31.
-- US jobs data and Fed guidance; Treasury yield response.
-- OPEC+ supply response and US SPR draw trend.
-- Asia stock rescue deployment details and KOSPI/CSI follow-through.
+- US/Saudi/Iran response to tugboat attacks and Houthi Riyadh/gas station strikes.
+- US JOLTS and payrolls; dollar near `20-month high`, UST yields.
+- BOJ December meeting signals; JGB yields and JPY.
+- China robot/outbound investment enforcement and Macau/robotics equity follow-through.
+- South Korea chip exports and AI slowdown calls; KOSPI/Asia tech.
 
 ## Open Questions (max 3)
-- Will Iran's energy and currency stress produce a diplomatic off-ramp or further escalation?
-- Will the US-China truce survive new tariffs and the lame-duck legislative rush?
-- Will the G3 rates repricing persist through December Fed/ECB guidance?
+- Will Houthi strikes on Saudi infrastructure broaden the war beyond oil shipping?
+- Will the BOJ deliver a December hike and extend G3 hawkish repricing?
+- Will China’s new tech/capital controls escalate US-China restrictions and pressure CNH?
 
 ## Key Levels (max 5)
-- `3mn` rial per US dollar, Iran currency record low ([FT](https://www.ft.com/content/ec74a5d7-9f38-4332-9ce8-9df6cebfbd96)) - blockade pain gauge.
-- `1982` US SPR oil stocks lowest since ([Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxOemZ0VjlObG5vbzU4Q1pndEJWeXp2RkJWNTVNekJaRmRFNi1wY0N6WE5kUFVMeDFKOVFzTEpLdHN1Tl83VGdjSnlGZWE2TUg1MXVWaExHVnhUZE1nN0Y2NGdiYmd4LU8yV2V1MmJtZV8wV1hNZkZaRmEwTVhqT05yam1nWk1qN1RJOE9nZ0V3Z2tuUW1QWjhyck1scndTWkZTUnZVUTR2d3ZRWGpncmVIN0NwcTB1UUFVU2o0eHplNA)) - physical oil supply floor.
-- `20%` US proposed tariff rate ([SCMP](https://www.scmp.com/week-asia/politics/article/3376334/why-singapore-talking-tough-us-tariffs)) - tariff risk trigger.
-- `7.9%` India Q3 GDP year on year ([FT](https://www.ft.com/content/e8ebe894-7c33-41bb-a350-c6bd987dd714)) - RBI tightening signal.
-- `2.2%` Canada Q3 GDP growth ([Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxNQzEwUjNTWWZPVS0zd3VidlRrbWxjNHBadWRORVh4bzFOeG9zQUNUWG9BdnNFdlV0aE0zaXFLY2ZXdVFLTjZCMjQwQWNfb2YwUF9PR3ZuN0MtSndJeTdYVUZkakp4Mk00SEkwN0duZkdhalNheE9BZnpmb1FPT1RtZXVHTDdoOUlFMW1XQkdISzJIeXhZVnVRUUtTRWE5M3A4R0I0SnN3NnB2RW1CelNUbGVVdldwX1RDMDNpREpB)) - BoC hike signal.
+- `20-month high` US dollar before US labor data ([Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA)) — dollar strength gauge.
+- `265%` South Korea chip shipment surge in November ([CNBC](https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html)) — AI export impulse.
+- `$1tn` South Korea annual exports first time ([FT](https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8)) — chip boom milestone.
+- `1.7 per cent` Australia home price decline in November ([SCMP](https://www.scmp.com/news/asia/australasia/article/3376369/australias-years-long-housing-boom-coming-abrupt-halt)) — RBA housing strain.
+- `10%` US champagne tariff rate Washington may lower ([FT](https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d)) — trade truce test.
