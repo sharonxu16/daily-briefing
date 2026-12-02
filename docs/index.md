@@ -1,87 +1,91 @@
 ---
 tags:
   - Macro/Hormuz_Blockade
-  - Macro/BOJ_Hawkish
+  - Macro/G3_Rates
   - Asset/Brent
-  - Asset/USD
-  - Trade/Long_Brent
+  - Asset/JPY
+  - Trade/Long_USD
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 1 8AM to Dec 1 5PM HKT</small>
+<small>Dec 1 5PM to Dec 2 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The Middle East escalation intensified in afternoon trading: Iran is now attacking the tugboat fleet keeping Hormuz open, Houthi cruise missiles targeted Riyadh and drones hit a Saudi gas station, and crude gained more than `$1` even as a 2027 glut warning capped the rally. Rates repricing was the other major driver, with BOJ officials signaling a high chance of a December hike, Treasury yields grinding higher and the dollar holding near a 20-month high into US labor data. Asia tech was mixed as AI slowdown calls cooled parts of the rally, while South Korea’s exports more than doubled on a `265%` surge in chip shipments and annual exports hit `$1tn`. China tightened outbound investment and robot exports, pulling robotics names lower and adding capital-flow friction. The cross-market thread is a risk premium concentrated in energy and the dollar, with central bank hawkishness competing against trade and tech restrictions.
+> Overnight the dominant driver was a fresh Gulf escalation: Iran reported three tankers hit naval mines near the Strait of Hormuz while the Revolutionary Guard navy said it would soon counter the US blockade, restoring a Middle East risk premium in oil. At the same time, the G3 rate repricing reasserted itself, with US manufacturing PMI near a four-year high, Treasury yields above 5 per cent, and traders keeping December Fed hike bets alive even as Eurozone inflation cooled. In Asia, the yen slid through 160 per dollar to its weakest since July, putting intervention risk front and center while Korea’s sticky inflation kept the BOK hawkish. On the China side, Hong Kong’s shift to renminbi water payments from 2028, Beijing’s rejection of US business-risk warnings, and new humanoid-robot export curbs reinforced a policy of offshore yuan promotion and tech leverage. The cross-market thread is a two-sided squeeze: Gulf oil-supply risk pushes energy and inflation premium higher just as stronger US data keeps G3 policy rates elevated, pressuring duration and risk-sensitive Asian FX.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Hormuz escalation widens: tugboat attacks, Houthi strikes on Saudi Arabia, oil gains
+### 📌 Hormuz escalation and oil risk premium
 
 **Fact**
-**Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open** ([WSJ](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVuQmRZaUdMV0RCMndwVDc2R2RIQmRmeTBXVjBFWGJyem1sUVFyQXNRZDhiSDFxVTk2QUx3YTZhQ04weEE0Z213QUFfUXVWZG9GTVhyX1doeGppLVBmdnlsdUUwS0lmNTQ2S2JEVUpHODAzVFViNEE4b2VwQVhMWlZ6cmFpM1VwbktQb0d4emV3bmxnczFaQUFnY3lEeExReVB3VWp5MnhId2h0Wmpv)). Iran war live: IRGC Navy says 2 tankers struck by naval mines off Oman; IRGC Navy says vessels were ‘relying on support and air cover of the aggressor US military... via unauthorised route’ ([Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack)). Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates ([CNBC](https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html)). Houthis attack Saudi gas station as fighting in Yemen displaces 370,000; drone attack on Khamis Mushait comes as displaced families in Yemen's Taiz face worsening food shortages ([Al Jazeera](https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000)). Oil gains more than `$1` as Mideast disruptions counter supply glut concern ([Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28)). The oil market faces a major surplus next year that stands to drag prices lower, which may spur OPEC+ to cut supply, Rystad Energy said ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns)).
+Iran says **three tankers hit naval mines near the Strait of Hormuz** ([Reuters 1](https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0F2OTdEd21jeGJpVHFLWjZ5YkE1UG5iVEtlVEVlNDBWT2V1b0JPS3N0SWlxbzdjbmtpLWNtc0hEZzM2bHBGdUw5aHQ3TnRSdXJlRnNmYk5sVVRLLUpPTnhJTHJLME9UeExXcmRUUDgzX215cEk0OWFGOXM2WkRxNmtSSHFNbWJ1UnctdFpQRm9WNUJUZ1UzeXZIemJYeFcwZm1RSzJ3bEJpYVhJRXBuaDJ3)). Iran will soon carry out plans to counter the US blockade, a Guards navy official says ([Reuters 2](https://news.google.com/rss/articles/CBMiygFBVV95cUxPODMtbVRRUjladG5fU0Eyc1J0VG9QX2haOTRZSkhDRzZUaFVqUV9BQ1pCXy1ESW9YOVVJck5Na0xaRWxOcDFzZUdrOTBEby1fT3poVVZPcjhwbTY0bHQ4b1UzVHUwT3Y3N21ZV3dCSUEzbjVTSmFoM3RScnVWUS02UDFUUkFiX2RmdlpXM1RaNGN4TXNKNGpMQnF4aGZJSU4yZmlYVjU5UXZWU3RFYnJBMFdJc0Y0SzhQdl9vY3oyQ2hQcmhrbHNyQmd3)). Trump says the US is not looking for an agreement with Iran ([Reuters 3](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA)). The UN chief called the US attack on Iran a "miscalculation" but said a deal is possible ([Reuters 4](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3d3di1wY0lXeVEwUHVOc0JpQUQxNlp3WUFOMWlVWFdNYXgtbTFOa1lJMzB3RHhieGQ3M0N4akVnYVpNMFVNc1hMMUN3SzhOSEQ1OUNRX2hDenU1M3VyQWpBd1NNV3h4eFptX2xCNXR4SlJ4aDFrU2RzUFkyUDcxVmYzU2syaFRINjhMUnI0U0F3Zm9UejBB)). Oil futures gained as the market added back a Middle East risk premium ([WSJ](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration; attacks on tugboats and Saudi infrastructure expand the conflict beyond tanker traffic and oil facilities.
-> * **Transmission / Market Read**: Risk-premium and supply-disruption channel favors **long Brent** and **long USD/Asia FX**, but 2027 glut cap limits upside.
-> * **Watchpoint / Confidence**: Invalidation if no new sea-lane or Saudi strikes and de-escalation talks resume; Confidence: High.
+> * **Narrative change**: Acceleration because tanker mines and Guards counter-blockade broaden the prior Hormuz escalation.
+> * **Transmission / Market Read**: Risk-premium and energy-inflation channel favors **long Brent**, **long USD**, and **short Asia FX** while transit stays threatened.
+> * **Watchpoint / Confidence**: Iran executing counter-blockade or further tanker attacks confirms; transit normalization reverses premium. Confidence: High due multi-source confirmation.
 
-### 📌 BOJ December hike signal compounds G3 rates repricing and dollar strength
+### 📌 G3 hawkish repricing
 
 **Fact**
-BOJ Officials Are Said to See High Chance of December Hike ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/boj-officials-are-said-to-see-high-chance-of-december-rate-hike)). Goldman Says Euro to Fall on Hawkish Fed, France Risks ([BBG](https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video)). Treasury yields inched higher early on Tuesday ahead of October's JOLTS job openings report and data on manufacturing activity, both due later in the session ([CNBC](https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html)). Dollar wobbles near `20-month high` before US labour data ([Reuters](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA)). Gold prices slip as strong US dollar, Fed hike bets weigh ([BT](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNREp1Ym1NN0pWWi1YSFhJdFJtWnh0Y2JicWptRFlGVE9YcXhZMXNCRGpuWVpBYkFKYWQtNWRVblNucm1PVDVjZXRQUURLam1MVi0tei1xNDFSLXhsNXdjaVE2c3pXVzhzcHg2R3ZLaTkyWTYwRUFOZm1XSzRodDNpdThvdDZ0RUZMREpFeEN1b3hxUklWb0tjdlNTb0tqbHlVbFJLTnA5TGw2LUhWdXItY3VQUllDLXc3dER2MnZKcUg)).
+Strong demand keeps US manufacturing PMI near a four-year high in November ([Reuters](https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM)). Treasury yields above `5%` as ISM data keeps Fed hike bets alive ([Investing.com](https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149)). US borrowing costs rose to their highest level in two weeks, with the two-year Treasury note yield jumping `0.11` percentage points ([FT](https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc)). Apollo’s Slok says the Fed risks a "big mistake" with a December hike ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration; BOJ December hike probability adds to the G3 hawkish rates repricing already underway.
-> * **Transmission / Market Read**: Policy channel; higher JGB yields support **long USD/JPY** and **long USD/Asia FX**; gold remains pressured.
-> * **Watchpoint / Confidence**: US JOLTS and payroll data validate or stall repricing; BOJ pre-meeting guidance is next. Confidence: Medium.
+> * **Narrative change**: Confirmation of strong US data and higher UST yields keeping hawkish repricing intact.
+> * **Transmission / Market Read**: Rates and policy channel supports **long USD** and **short duration**, while higher UST yields pressure **global equities**.
+> * **Watchpoint / Confidence**: US payrolls and Fed decision; soft payrolls reverse hawkish bets. Confidence: Medium.
 
-### 📌 China broadens tech and capital controls: robot exports, outbound investment, gambling crackdown
+### 📌 Asia FX divergence and Japan intervention risk
 
 **Fact**
-The export controls focus on the most powerful robots, and are China's latest measures aimed at restricting the country's tech from going overseas ([CNBC](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html)). China has begun enforcing tougher outbound investment rules, giving Beijing broader oversight of the capital, technology and talent leaving the country ([CNBC](https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html)). 異動股丨機械人概念股捱沽 內地對分腿式機械人出口管制 ([HKEJ](https://news.google.com/rss/articles/CBMikwNBVV95cUxNaS1mZHhCTlNQczJKM2hiLTdqd04ta0ZmR2xNelRpOTJ2QWdoLUhocFFneWctcVNjZmJ0NkdPSWFaXzlMaFJrZldGY2pJZ3FfTFhkVGk3c3hjZm5vMm1SaXZLWl8tU3JTd29SX3BPRDViaUFQRzI0VlIwaXNaZmp6Yld0WlFKRVpPaTRmamU4SHNLQjNtVkdyc2V1NlBucGx5a2FiTHhhdl9xQkN0eTZVT1dJb25qaGlQTmFqZU1mVzJJbDFmaHdWRlBJeThmQjBNQjAzeHd2U01DTGlybmo0cjl4WXptTng0SWhzc2ZQeVBZb3Rjb244ZDZxQzlYR3pURF9LMmdqOGtzS0d0TVMyMnUwOFRzWC02dUJHbFlNZ1p0bUVYa0d6cHMyaVN0QUNsNFhIYUNVNnVXdUVjaElkcHdZYmlOMXdXXzlNc1pIYVRzRDhSZlBxd1E5NzVmdW05clNMaGpEOWtDQVZhMDA5cFN2NldqZHZQLWIxRXkwNlVZUVpoVGExZXVjZXV0d1RnV3Vz)). Shares of major Macau casino operators fell on Tuesday as China’s new regulations on cross-border gambling raised investor concerns that tighter scrutiny of mainland Chinese gamblers could weigh on the world’s largest gaming market. On the Hong Kong exchange, Galaxy Entertainment Group dropped `0.8 per cent` to `HK$33.28`, Wynn Macau fell `1.4 per cent` ([SCMP](https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets)). China curbs cross-border gambling to stem capital flight ([BT](https://news.google.com/rss/articles/CBMiogFBVV95cUxPemxQbk5FRFlUd0JnSmtoS2x5TzNNbC12SFc3NUxvX1hLYUVvYVc5cXJUZVdITDZwU3k5SVYzYTBNdDFpalFUNTRKbmEycjZCSVU0eU9sZVhaMUhfMWtlZzZRU0JVSk8xdG41ZUQ4M2UxRXRnelRaemt3eldOWV82OS1Sb1NsODlLdzZQSkhQVzNZM0RHTkhBNFBJU21lYlcwZEE)).
+The yen weakened past the closely watched level of `160 per dollar`, putting traders on alert for potential intervention by Japanese authorities to support the currency ([BBG 1](https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch)). South Korea inflation stays sticky despite the BOK’s tightening bias ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-01/south-korea-inflation-stays-sticky-despite-bok-s-tightening-bias)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New; China broadens capital and technology controls beyond tariffs, adding outflow friction and tech decoupling pressure.
-> * **Transmission / Market Read**: Capital-flow and risk-premium channel supports **higher USD/CNH** and **short China robotics/Macau equities**.
-> * **Watchpoint / Confidence**: Expansion into named tech entities or CNH depreciation validates; contained gambling-only rules invalidate. Confidence: Medium.
+> * **Narrative change**: Acceleration because yen broke `160` for the first time since July and intervention alert is now live.
+> * **Transmission / Market Read**: Policy-divergence and capital-flow channel favors **long USD/JPY**, while BOK hawkishness supports **KRW**.
+> * **Watchpoint / Confidence**: Japan MOF intervention or explicit FX jawboning; Korean inflation follow-through. Confidence: Medium.
+
+### 📌 China policy leverage and offshore yuan
+
+**Fact**
+Hong Kong will pay for its water supply from the Chinese mainland in renminbi for the first time in 2028 under a new agreement, aligning with the city’s inaugural five-year plan to boost offshore yuan adoption ([SCMP](https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376477/hong-kong-pay-dongjiang-water-yuan-2028-part-currency-hub-drive)). China rejected a US business-risk warning, saying curbs hurt firms ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms)). China restricted exports of humanoid robots and underlying technology ([CNBC](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html)).
+
+> [!info] [AI Reasoning]
+> * **Narrative change**: Confirmation of China policy leverage; offshore yuan water settlement adds to RMB internationalization.
+> * **Transmission / Market Read**: Capital-flow and policy channel is mildly **CNH-positive** longer-run, but tech export controls keep **US-China tech risk premium**.
+> * **Watchpoint / Confidence**: Expanded US entity list or CNH pressure; Confidence: Medium.
 
 ---
 
 ## 🌍 Global Radar
 
 ### 📊 Economic Indicators
-- China factory activity expands at slowest pace in 3 months, private PMI shows ([Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFdpekNFel8zcDhSRlM0ZndYWVNrX185SmxWRWFvTXF0MkZmVUlGTjFJWXIxeExjcGRNaHZ5c0FsOU5GZ3hrZUVubVlRdm56N242YThRTnllRERGUEZJTEw2TGxuQnR3NFV3MUNnbzNfbEJmbXdQcDNGVC13Uk9OcGpiamM4T254NU5ncGxOZ1dQSVl5QnBkSU1VczIxZXNGZkROcGZqekdjZ1lWQUVVRE9wbmxYOXgtOGc)).
-- South Korea exports more than double in November as chip shipments surge `265%` ([CNBC](https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html)).
-- Soaring demand for chips from Samsung and SK Hynix helps country join ranks of US, China and Germany ([FT](https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8)).
-- Australia’s slump in home prices deepened in November after interest rate rises and tax changes condemned the market to its worst downturn in 40 years, with few signs the eight-month-long slide is nearing an end. Figures on Tuesday from property data firm Cotality showed national home prices fell `1.7 per cent` in November from October ([SCMP](https://www.scmp.com/news/asia/australasia/article/3376369/australias-years-long-housing-boom-coming-abrupt-halt)).
+- Eurozone inflation eases to `3.7%` in November; consumer price growth remains far above the ECB’s 2% target ([FT](https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128)).
+- Trump’s immigration crackdown is slowing the economy and shrinking the population; U.S. GDP growth will be reduced by about `0.2` percentage points this year ([CNBC](https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html)).
 
 ### 🏦 Central Banks
-- **Reserve Bank of Australia** — Australia’s inflation is still “uncomfortably” high and the Reserve Bank must remain agile as it seeks to stabilize prices, Governor Michele Bullock said ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/bullock-says-rba-must-be-agile-as-inflation-uncomfortably-high)).
-- **European Central Bank** — Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting)).
+- **Fed** — Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow Service ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/fed-expands-bank-credit-union-use-of-payment-network-system)).
+- **BOE** — Another rate hike is not a done deal, says Bank of England rate-setter ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/another-rate-hike-is-not-a-done-deal-says-bank-of-england-rate-setter)).
 
 ### 🌐 Geopolitics & Policy
-- North Korea’s Kim Jong Un in China for talks with Xi Jinping; Analysts say visit aimed at deepening countries’ economic and geopolitical partnership ([FT](https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706)).
-- Singapore says Asean states need not go ‘bending and begging’ for superpower handouts; Singapore’s foreign minister criticises Trump’s tariffs as ‘sloppy staff work’ after Washington mistook a trade deficit for a surplus ([SCMP](https://www.scmp.com/week-asia/economics/article/3376410/singapore-says-asean-states-need-not-go-bending-and-begging-superpower-handouts)).
-- France says the US is ready to lower champagne tariffs; Trade minister Nicolas Forissier tells journalists that Washington is ‘starting to move’ on reducing the `10%` rate ([FT](https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d)).
-- Malaysia has asked the United States for a list of companies importing advanced Nvidia chips to help it prevent their transshipment to other countries, the trade minister said on Tuesday ([SCMP](https://www.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls)).
+- North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit ([CNBC](https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html)).
+- France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea ([FT](https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f)).
+- Trump says Turkey agreed to get rid of Russian S-400 defences so it can buy F-35s ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3376497/trump-says-turkey-agreed-get-rid-russian-s-400-defences-so-it-can-buy-f-35s)).
+- Nvidia’s Huang denies sharing secrets with suspected China spy as Trump comes to his defense ([Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR)).
 
 ### 🛢️ Commodities
-- Bharat Petroleum Corp. plans to secure more than a third of its crude needs next year through long-term contracts with Persian Gulf producers, keeping purchases steady despite the supply disruptions caused by the Middle East war ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war)).
-
-### 📈 Equities
-- Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally ([WSJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1RHUUFnMEE5bzFrOG5VSVE3Q0xkT0s1S2d1dXB3M1h6MWpYWUJ0Q1dKZDlXNjNZN1J4TDZTLS0yWUlEdTlLS3NMeTh3TkZ6Y2dZQ3VkUVhkbm9sei1xSmFmY1llV2NuZ2FtNW9mOWNkQkJMMnMzXzUzandmUURDWU1vWWFCWUlSb2ZJZDN6QVB1RmZVLVVVeFpyakRpZTZQVHBRVHFHa29fVjRENkhpd1dDMXVJZw)).
-- Asia tech shares edge higher, dollar supported with AI, Fed risks in focus ([Reuters](https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ)).
+- With the future of Gulf energy supply chains in the balance because of the wars in Iran and Yemen, efforts are under way to revive long-thwarted plans to turn Afghanistan and Pakistan into a natural gas export corridor ([SCMP](https://www.scmp.com/week-asia/economics/article/3376435/afghan-pakistan-gas-plans-get-saudi-led-revival-amid-hormuz-turmoil)).
 
 ---
 
@@ -94,52 +98,46 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Oil Market Risks ‘Big, Big Surplus’ in 2027, Rystad Warns](https://www.bloomberg.com/news/articles/2026-12-01/global-oil-market-risks-big-big-surplus-in-2027-rystad-warns)
-  - [BOJ Officials Are Said to See High Chance of December Hike](https://www.bloomberg.com/news/articles/2026-12-01/boj-officials-are-said-to-see-high-chance-of-december-rate-hike)
-  - [Goldman Says Euro to Fall on Hawkish Fed, France Risks](https://www.bloomberg.com/news/videos/2026-12-01/goldman-says-euro-to-fall-on-hawkish-fed-france-risks-video)
-  - [Bullock Says RBA Must be Agile as Inflation ‘Uncomfortably’ High](https://www.bloomberg.com/news/articles/2026-12-01/bullock-says-rba-must-be-agile-as-inflation-uncomfortably-high)
-  - [Christine Lagarde Set to Take WEF Helm After Rule Change at Friday Meeting](https://www.bloomberg.com/news/articles/2026-12-01/lagarde-set-to-take-wef-helm-after-rule-change-at-friday-meeting)
-  - [Major Indian Refiner Stands by Mideast Oil Suppliers Despite War](https://www.bloomberg.com/news/articles/2026-12-01/major-indian-refiner-stands-by-mideast-oil-suppliers-despite-war)
-  - [US LNG Flowing to Europe as Premium Over Asia at Four-Year High](https://www.bloomberg.com/news/articles/2026-12-01/us-lng-flowing-to-europe-as-premium-over-asia-at-four-year-high)
+  - [Apollo’s Slok Says Fed Risks ‘Big Mistake’ With a December Hike](https://www.bloomberg.com/news/articles/2026-12-01/apollo-s-slok-says-fed-risks-big-mistake-with-december-hike)
+  - [Yen Falls to Weakest Since July, Reviving Intervention Risk](https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch)
+  - [South Korea Inflation Stays Sticky Despite BOK’s Tightening Bias](https://www.bloomberg.com/news/articles/2026-12-01/south-korea-inflation-stays-sticky-despite-bok-s-tightening-bias)
+  - [China Rejects US Business-Risk Warning, Says Curbs Hurt Firms](https://www.bloomberg.com/news/articles/2026-12-01/china-rejects-us-business-risk-warning-says-curbs-hurt-firms)
+  - [Fed Expands Access to FedNow Payments System for Banks, Credit Unions](https://www.bloomberg.com/news/articles/2026-12-01/fed-expands-bank-credit-union-use-of-payment-network-system)
+  - [Another Rate Hike Is Not a Done Deal, Says Bank of England Rate-Setter](https://www.bloomberg.com/news/articles/2026-12-01/another-rate-hike-is-not-a-done-deal-says-bank-of-england-rate-setter)
+  - [Asian Stocks Set to Climb on AI Rally, Yen Weakens: Markets Wrap](https://www.bloomberg.com/news/articles/2026-12-01/stock-market-today-dow-s-p-live-updates)
+  - [VIX Extends Decline as Dip Buyers Flood Back Into US Stocks](https://www.bloomberg.com/news/articles/2026-12-01/vix-extends-decline-as-dip-buyers-flood-back-into-us-stocks)
 
 - **Reuters**
-  - [Oil gains more than $1 as Mideast disruptions counter supply glut concern](https://news.google.com/rss/articles/CBMitwFBVV95cUxQZ1pjbVE1Uk82SDN1by1Iamp2U0JmR0lXb0lDRkpuQnVjSzljeVlhNF9mYVZFSFFaOEI4Q0NlWDRyM0xBVVc5eGtVblA0bkhndUk5YThtZHdTSTcyMW1oTVQ0WXhyTWU1RG9nd0REd3diQmxTcFhDOGs0Y1hMVVRRUDNSQjIxSlhXWEZ0QkFoUEQzN3dRS2N1eHY4cVN0Z1VEaU1yeDNZNlhfZjFQcmhnbG1Pd0UyT28)
-  - [Dollar wobbles near 20-month high before US labour data](https://news.google.com/rss/articles/CBMipAFBVV95cUxNSUNCeUZnVGFuazVuRWhuVy02aC1rWXV4Q1FidmdQS1pWdTNTU3RqQ21xcEZVdFZST3pVWXctWFI5aTB0YkREbDl2aGtXdXpBb3FkQmxXRHNXSWhIRk9wOUJvTTBSa3NOUURjemlITmFhWnRhbktBa2tkWUVQR2NPcms5RmhxVEVDazdoTHBaUVpjTjhtRm9xSnBVZ2VGXy04MDR5TA)
-  - [China factory activity expands at slowest pace in 3 months, private PMI shows](https://news.google.com/rss/articles/CBMiugFBVV95cUxNZFdpekNFel8zcDhSRlM0ZndYWVNrX185SmxWRWFvTXF0MkZmVUlGTjFJWXIxeExjcGRNaHZ5c0FsOU5GZ3hrZUVubVlRdm56N242YThRTnllRERGUEZJTEw2TGxuQnR3NFV3MUNnbzNfbEJmbXdQcDNGVC13Uk9OcGpiamM4T254NU5ncGxOZ1dQSVl5QnBkSU1VczIxZXNGZkROcGZqekdjZ1lWQUVVRE9wbmxYOXgtOGc)
-  - [Japan, Kuwait to expand joint crude oil stockpiling](https://news.google.com/rss/articles/CBMioAFBVV95cUxORTNvMnNycWdYRjVwVVNiSGV6YkxxeGRYV1A2bHkyMVBmX1MybzlaNk9MSEt6VE5wTkZGclZHMUdtNW83NzhGR0ZSLVNLZGliaW5SQXVpS2JueTFidGhtdTJaNGpIZUxkU2FHSVdCV2JfUGRMNTVMTDNTWUJoc012VGNKSDNGa2EyeExxSzRmRDlCQnpfZGFjTzgwd1ZPdjdF)
-  - [Asia tech shares edge higher, dollar supported with AI, Fed risks in focus](https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ)
+  - [Iran says three tankers hit naval mines near the Strait of Hormuz](https://news.google.com/rss/articles/CBMisgFBVV95cUxPX0F2OTdEd21jeGJpVHFLWjZ5YkE1UG5iVEtlVEVlNDBWT2V1b0JPS3N0SWlxbzdjbmtpLWNtc0hEZzM2bHBGdUw5aHQ3TnRSdXJlRnNmYk5sVVRLLUpPTnhJTHJLME9UeExXcmRUUDgzX215cEk0OWFGOXM2WkRxNmtSSHFNbWJ1UnctdFpQRm9WNUJUZ1UzeXZIemJYeFcwZm1RSzJ3bEJpYVhJRXBuaDJ3)
+  - [Iran will soon carry out plans to counter US blockade, Guards' navy official says](https://news.google.com/rss/articles/CBMiygFBVV95cUxPODMtbVRRUjladG5fU0Eyc1J0VG9QX2haOTRZSkhDRzZUaFVqUV9BQ1pCXy1ESW9YOVVJck5Na0xaRWxOcDFzZUdrOTBEby1fT3poVVZPcjhwbTY0bHQ4b1UzVHUwT3Y3N21ZV3dCSUEzbjVTSmFoM3RScnVWUS02UDFUUkFiX2RmdlpXM1RaNGN4TXNKNGpMQnF4aGZJSU4yZmlYVjU5UXZWU3RFYnJBMFdJc0Y0SzhQdl9vY3oyQ2hQcmhrbHNyQmd3)
+  - [Trump says US is not looking for an agreement with Iran](https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUVF1RjFpOUNvWTRQaG1XaTBMdEI0QWtZWllUNElxOC1yODd2eGdobTlwM2pTbzhUMFVhaWxHdnF2NXVQeTQyUGFkeUJJcGZWSFhuS1h0LU9jT21xQ3U2ZkpUSTg4RnFIclRFZjBobmYzX2IwMlA1OHNBSGt6N3l5Tl9hbnkzbU1RWTNuZ0hraTQ5M2p1UzBuYV94YVRCdTh3WjhlcXNjdkozSDA)
+  - [UN chief calls US attack on Iran 'miscalculation,' sees deal possible](https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3d3di1wY0lXeVEwUHVOc0JpQUQxNlp3WUFOMWlVWFdNYXgtbTFOa1lJMzB3RHhieGQ3M0N4akVnYVpNMFVNc1hMMUN3SzhOSEQ1OUNRX2hDenU1M3VyQWpBd1NNV3h4eFptX2xCNXR4SlJ4aDFrU2RzUFkyUDcxVmYzU2syaFRINjhMUnI0U0F3Zm9UejBB)
+  - [Strong demand keeps US manufacturing PMI near four-year high in November](https://news.google.com/rss/articles/CBMitAFBVV95cUxPa0RhbFhMYTl1Y2l1RjdaeXFoZmNPX3dVb2NDS3gwRU5vbGIyNlcyYjJNVEJVcDEtbEYzNW9ZQ3F5WjhVeEtiQ2Z5UlpaemhqWTNVWktiaGowZVBHeDdvTGdDeFAwQjdiX2p5WXhSelZRVlpfdUZ4S2JJYVNjc3lVNUNCdl9TeFRCa1BuR1Z6M2xMREdtRmYzUkJjY0xRZzNJaWl6SUFCT013RkRGQ3UyTXNwcFM)
+  - [Nvidia's Huang denies sharing secrets with suspected China spy as Trump comes to his defense](https://news.google.com/rss/articles/CBMivgFBVV95cUxPc0FKekVqdDV2S1U3QlNQMEROZzNycWtXNnowelQxekNpeVRiSzBUNzdiUi1naXRHa2VLZFNlbnYzZVdaNUNrN0lyb282Nlhaa05YbUZYV3luRFlZM2s4eGpJQlJBSUplSDByYVdLdzBqYU5IbjVVQUxlVC1lemtIRndLT0w1d1pUMzFFRF9tZkRUbWNhQjVSeC1FNFdJczl5VTF0RUFET3lJSGcxVXUxa2xnTDloa2NxclFBUFNR)
+  - [BP granted license for offshore gas exploration in Venezuela](https://news.google.com/rss/articles/CBMixgFBVV95cUxNeFRQTE52MjUxVFAwMzNQTXFURHVvUTBkS2FfbTNjU0huVXJLS2U2LTMxNW9XV2tRRjJRYmI3eWR2QVBiUHVsRXZMVkNEYTBRTzhrc1dNWTduYlpoOEozcnVMVWkxNkI0a3hfWEhoNlR2VHlOLWxXNmdIRk10M3Q1djdzZmJHaW9tbk14VGFzTURzeWFzalVMMWRETllOSjVVbk8wcXJXYWQwSUxHQ0Vrd3pINU5EVm5yYXB1bXpDeWdwaVZBRnc)
+  - [AI stocks rebound, yields rise ahead of jobs data](https://news.google.com/rss/articles/CBMie0FVX3lxTFAwQVFlbVB0b0hMb1hocVAwZFBIekpaWlpnS2t1NUFGQm5hUVBscmtuVUo5WERKWU11Zkc5UGFtSUlwblp2MFJJeFVFOXpxTnM5cnNTMzBlV2VrVTk3YTV5T282aWxpSTFIQUdJRk1xY3pna3oxR2JVV1FGRQ)
 
 - **WSJ**
-  - [Iran Is Now Attacking the Fleet of Tugboats Keeping Hormuz Open](https://news.google.com/rss/articles/CBMirwFBVV95cUxNNnVuQmRZaUdMV0RCMndwVDc2R2RIQmRmeTBXVjBFWGJyem1sUVFyQXNRZDhiSDFxVTk2QUx3YTZhQ04weEE0Z213QUFfUXVWZG9GTVhyX1doeGppLVBmdnlsdUUwS0lmNTQ2S2JEVUpHODAzVFViNEE4b2VwQVhMWlZ6cmFpM1VwbktQb0d4emV3bmxnczFaQUFnY3lEeExReVB3VWp5MnhId2h0Wmpv)
-  - [Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally](https://news.google.com/rss/articles/CBMitgFBVV95cUxOT1RHUUFnMEE5bzFrOG5VSVE3Q0xkT0s1S2d1dXB3M1h6MWpYWUJ0Q1dKZDlXNjNZN1J4TDZTLS0yWUlEdTlLS3NMeTh3TkZ6Y2dZQ3VkUVhkbm9sei1xSmFmY1llV2NuZ2FtNW9mOWNkQkJMMnMzXzUzandmUURDWU1vWWFCWUlSb2ZJZDN6QVB1RmZVLVVVeFpyakRpZTZQVHBRVHFHa29fVjRENkhpd1dDMXVJZw)
+  - [Oil Futures Gain as Market Adds Back Middle East Risk Premium](https://news.google.com/rss/articles/CBMinwFBVV95cUxPOFJjU0hoM3FjSUxXZWpodnVNbi15TXIwQzBTd2VEQnFBSGxoVTNXbDNidGk2X3hiOVdlM0Y4cE4yWW1ZS29lM3p3WnphVG1GMjFXSm5JM25ieXlnNU5zQjNHeVVPakUzWWg5bGo4LUl2OEZlajZXTVFjS2xRclJINGJZUEN0aWpXYkh1X3oxS2I4dmJYLVpiQjdOS0NTcEU)
+  - [U.S. Natural Gas Futures Gain on Colder Weather Forecasts](https://news.google.com/rss/articles/CBMisAFBVV95cUxNaDZsV3NORGkxSGRIMG44TldpOHd4Yzd4TGlqekRqOEs4ZG1zam1QRDNVSzM2RG9GbEpyQmN6N1BFM29fenF2ZjEtaWtEdmo0OXU2TC1sbXFidTc4dTB2NDdRRkFmVG84RTlEbnBOM2lsLU1BeFFXbkNYNFBrc1JES21QbU1yR2ZQUFpjc1hNT1h6YVRwYkZvazNJSmZaSmd6aTJLNHB4cnc0RXp0cjRudA)
+  - [Copper Trade Flow Flips to China From U.S.](https://news.google.com/rss/articles/CBMikAFBVV95cUxOcXVKWi1DXzNBS2lyQnJBMFRCS0lrQVZtTndVMkRLajNHVEwwSmQza3dtQmd0VEhOUlV1cnFNZy05VDZNbzFUYjB2QV9mRi14bXNkTnhFUXB5YU10VTBFbDFZR0VOOWM3ZzVQTEpPRGthM0dESGg2djhJVmFoZVNKUEdkbXdoS1lNUEE5WlhFbXQ)
 
 - **FT**
-  - [France says the US is ready to lower champagne tariffs](https://www.ft.com/content/2c864a46-d227-40c4-8404-5df95bf0ed0d)
-  - [AI boom boosts South Korea’s annual exports to $1tn for first time](https://www.ft.com/content/bf82d588-e242-433a-a6cd-bad504bd8eb8)
-  - [North Korea’s Kim Jong Un in China for talks with Xi Jinping](https://www.ft.com/content/f8c9d39f-16be-40b3-bcea-dacb1d17d706)
+  - [US borrowing costs rise to highest level in two weeks](https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc)
+  - [Eurozone inflation eases to 3.7% in November](https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128)
+  - [Dip in inflation unlikely to deter ECB’s December rate rise](https://www.ft.com/content/bedff34f-623a-44a4-92be-0f539bc9690a)
+  - [France threatens to oppose ‘Made in Europe’ deal over inclusion of Japan and South Korea](https://www.ft.com/content/9922f36a-436c-426c-a439-81a17bcf414f)
+  - [BlackRock turns bullish on US stocks following tech sell-off](https://www.ft.com/content/de7565ef-fda3-454b-9ca0-894ae2c43bda)
 
 - **CNBC**
-  - [Iran-backed Houthis fire cruise missiles toward Riyadh, Saudi-led coalition says, as fighting escalates](https://www.cnbc.com/2026/12/01/iran-trump-war-hormuz-oil-.html)
-  - [Treasury yields inch higher as investors await jobs data](https://www.cnbc.com/2026/12/01/treasury-yields-bonds-fed.html)
   - [China restricts exports of humanoid robots — and underlying tech](https://www.cnbc.com/2026/12/01/china-humanoid-robot-export-controls.html)
-  - [China tightens grip on outbound investment as firms grow more cautious of going abroad](https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html)
-  - [South Korea exports more than double in November as chip shipments surge 265%](https://www.cnbc.com/2026/12/01/south-korea-exports-double-as-chip-shipments-surge-265percent.html)
+  - [Trump’s immigration crackdown is slowing the economy and shrinking the population, report says](https://www.cnbc.com/2026/12/01/trump-immigration-gdp-population-growth.html)
+  - [North Korea’s Kim Jong Un holds talks with China’s Xi in historic state visit](https://www.cnbc.com/2026/12/01/north-korea-kim-jong-un-china-xi-meeting.html)
 
 - **SCMP**
-  - [New Beijing gambling rules lead investors to rethink stock bets](https://www.scmp.com/business/china-business/article/3376377/new-beijing-gambling-rules-lead-investors-rethink-stock-bets)
-  - [Singapore says Asean states need not go ‘bending and begging’ for superpower handouts](https://www.scmp.com/week-asia/economics/article/3376410/singapore-says-asean-states-need-not-go-bending-and-begging-superpower-handouts)
-  - [Malaysia asks US for list of Nvidia chip importers to enforce export controls](https://www.scmp.com/news/asia/southeast-asia/article/3376426/malaysia-asks-us-list-nvidia-chip-importers-enforce-export-controls)
-  - [Australia’s years-long housing boom is coming to an abrupt halt](https://www.scmp.com/news/asia/australasia/article/3376369/australias-years-long-housing-boom-coming-abrupt-halt)
+  - [Hong Kong to pay for Dongjiang water in yuan from 2028 as part of currency hub drive](https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376477/hong-kong-pay-dongjiang-water-yuan-2028-part-currency-hub-drive)
+  - [Trump says Turkey agreed to get rid of Russian S-400 defences so it can buy F-35s](https://www.scmp.com/news/world/united-states-canada/article/3376497/trump-says-turkey-agreed-get-rid-russian-s-400-defences-so-it-can-buy-f-35s)
+  - [Afghan-Pakistan gas plans get a Saudi-led revival amid Hormuz turmoil](https://www.scmp.com/week-asia/economics/article/3376435/afghan-pakistan-gas-plans-get-saudi-led-revival-amid-hormuz-turmoil)
 
-- **Al Jazeera**
-  - [Iran war live: IRGC Navy says 2 tankers struck by naval mines off Oman](https://www.aljazeera.com/news/liveblog/2026/12/1/iran-war-live-gas-facility-hit-in-saudi-arabia-houthis-claim-attack)
-  - [Houthis attack Saudi gas station as fighting in Yemen displaces 370,000](https://www.aljazeera.com/news/2026/12/1/houthis-attack-saudi-gas-station-as-fighting-in-yemen-displaces-370000)
-
-- **BT**
-  - [Gold prices slip as strong US dollar, Fed hike bets weigh](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNREp1Ym1NN0pWWi1YSFhJdFJtWnh0Y2JicWptRFlGVE9YcXhZMXNCRGpuWVpBYkFKYWQtNWRVblNucm1PVDVjZXRQUURLam1MVi0tei1xNDFSLXhsNXdjaVE2c3pXVzhzcHg2R3ZLaTkyWTYwRUFOZm1XSzRodDNpdThvdDZ0RUZMREpFeEN1b3hxUklWb0tjdlNTb0tqbHlVbFJLTnA5TGw2LUhWdXItY3VQUllDLXc3dER2MnZKcUg)
-  - [China curbs cross-border gambling to stem capital flight](https://news.google.com/rss/articles/CBMiogFBVV95cUxPemxQbk5FRFlUd0JnSmtoS2x5TzNNbC12SFc3NUxvX1hLYUVvYVc5cXJUZVdITDZwU3k5SVYzYTBNdDFpalFUNTRKbmEycjZCSVU0eU9sZVhaMUhfMWtlZzZRU0JVSk8xdG41ZUQ4M2UxRXRnelRaemt3eldOWV82OS1Sb1NsODlLdzZQSkhQVzNZM0RHTkhBNFBJU21lYlcwZEE)
-
-- **HKEJ**
-  - [異動股丨機械人概念股捱沽 內地對分腿式機械人出口管制](https://news.google.com/rss/articles/CBMikwNBVV95cUxNaS1mZHhCTlNQczJKM2hiLTdqd04ta0ZmR2xNelRpOTJ2QWdoLUhocFFneWctcVNjZmJ0NkdPSWFaXzlMaFJrZldGY2pJZ3FfTFhkVGk3c3hjZm5vMm1SaXZLWl8tU3JTd29SX3BPRDViaUFQRzI0VlIwaXNaZmp6Yld0WlFKRVpPaTRmamU4SHNLQjNtVkdyc2V1NlBucGx5a2FiTHhhdl9xQkN0eTZVT1dJb25qaGlQTmFqZU1mVzJJbDFmaHdWRlBJeThmQjBNQjAzeHd2U01DTGlybmo0cjl4WXptTng0SWhzc2ZQeVBZb3Rjb244ZDZxQzlYR3pURF9LMmdqOGtzS0d0TVMyMnUwOFRzWC02dUJHbFlNZ1p0bUVYa0d6cHMyaVN0QUNsNFhIYUNVNnVXdUVjaElkcHdZYmlOMXdXXzlNc1pIYVRzRDhSZlBxd1E5NzVmdW05clNMaGpEOWtDQVZhMDA5cFN2NldqZHZQLWIxRXkwNlVZUVpoVGExZXVjZXV0d1RnV3Vz)
-
----
+- **Investing.com**
+  - [Treasury yields above 5% as ISM data keeps Fed hike bets alive](https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149)
