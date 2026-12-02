@@ -1,26 +1,25 @@
 # Macro State — Last updated: 2026-12-02
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Hormuz blockade and oil supply shock** — Status: Acceleration; tankers hit naval mines and Iran Guards vow to counter US blockade, restoring oil risk premium; next trigger Iran counter-action or further Hormuz tanker attacks.
-- **G3 hawkish rates repricing** — Status: Acceleration; US manufacturing PMI near four-year high, Treasury yields above `5%`, Eurozone inflation cooling but ECB hike still looms; next trigger US payrolls and Fed decision.
-- **Asia FX divergence / Japan intervention risk** — Status: Acceleration; yen broke `160` to weakest since July, Korea inflation sticky with BOK hawkish; next trigger MOF intervention signal or Korean inflation/BoK follow-through.
-- **China tech/capital controls and offshore RMB** — Status: Confirmation; Hong Kong to pay Dongjiang water in yuan from 2028, China rejects US business warning, humanoid robot export controls; next trigger US entity expansion or CNH pressure.
+- **Hormuz blockade and oil supply shock** — Status: Acceleration; Iran parliament speaker threatened Gulf oil exports while Iranian crude still trickled through, keeping risk premium bid; next trigger actual port/export action or shipping attack escalation.
+- **Asia FX divergence / Japan intervention risk** — Status: Acceleration; yen touched `160.90`, Katayama signaled bold FX action, markets expect intervention post-FOMC; next trigger MOF intervention or BOJ signal.
+- **G3 hawkish rates repricing** — Status: Confirmation; dollar near `21-month` high on Fed hike bets, Australia GDP miss shows tightening pressure; next trigger US payrolls and Fed decision.
+- **China-US chip war and tech controls** — Status: Acceleration; Jensen Huang warned US curbs could strengthen Huawei, ringgit hit one-year low on chip curbs; next trigger US chip action details or China tech response.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Iran executes counter-blockade or additional tanker attacks near Hormuz.
-- US payrolls and Fed decision; UST yields near `5%` and USD direction.
-- Japan MOF intervention or explicit FX jawboning around `160`.
-- China robot/outbound investment enforcement and CNH stability.
-- South Korea BOK/chip/AI data follow-through after sticky inflation.
+- Iran acts on parliament speaker retaliation threat or shipping attacks escalate near Hormuz.
+- Japan MOF intervention or BOJ leaning post-FOMC.
+- US payrolls and Fed decision; dollar near `21-month` high.
+- Korea record budget passage and updated KTB bond supply schedule.
+- Malaysia policy response to ringgit one-year low / US chip-curb clarification.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will Iran execute its announced counter-blockade after tankers hit naval mines?
-- Will strong US data push the Fed to hike in December despite Slok warning of a policy mistake?
-- Will yen weakness through `160` trigger an actual Japan intervention?
+- Will Iran's parliament speaker threat translate into actual attacks on Gulf oil export flows?
+- Will Japan intervene before FOMC or wait as analysts expect?
+- Does Korea's bond supply cut signal a broader Asia sovereign supply shift on chip-boom revenue?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- `160 per dollar` yen weakest since July, intervention risk ([BBG](https://www.bloomberg.com/news/articles/2026-12-01/yen-at-weakest-since-july-puts-traders-on-intervention-watch)).
-- `5%` Treasury yields above, Fed hike bets alive ([Investing.com](https://www.investing.com/news/forex-news/treasury-yields-above-5-as-ism-data-keeps-fed-hike-bets-alive-93CH-5059149)).
-- `3.7%` Eurozone inflation November, still above ECB target ([FT](https://www.ft.com/content/70330e23-e499-40bc-abcd-ab54a93b3128)).
-- `0.11 percentage points` US two-year Treasury yield jump ([FT](https://www.ft.com/content/f8b93c1d-c545-442e-83ee-8a20b19e60fc)).
-- `HK$5 billion` annual Dongjiang water payments in yuan 2027-2029 ([SCMP](https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3376477/hong-kong-pay-dongjiang-water-yuan-2028-part-currency-hub-drive)).
+- `160.90` per dollar yen intraday low, weakest since late July; intervention watch ([SCMP](https://www.scmp.com/economy/global-economy/article/3376550/why-japan-may-wait-stepping-yen-weakens-beyond-key-level)).
+- `21-month` dollar high on Fed rate-hike bets, yen at intervention levels ([Investing](https://www.investing.com/news/forex-news/asia-fx-weakens-with-yen-above-160-dollar-steady-as-rate-hike-bets-persist-5060338)).
+- `1.9%` Australia Q3 GDP, more than one-year low, missed estimates ([CNBC](https://www.cnbc.com/2026/12/02/australia-gdp-q3-growth-economy-.html)).
+- `$4,600` gold average 2027 forecast, UBS ([WSJ](https://news.google.com/rss/articles/CBMisAFBVV95cUxQQ2pLSGVldVZ1RFZ1aTB0TndMWVJKSkdGbnNycS12aWg2WE9qOUo3bWx0NUVxcVQ5SXdfQTQ3SEoxcjZGcTdjNXF6Rm5XSE1rd1oyVkZZd3RpZHUzdkNOV2ItWkxsY2NSZHRhOFZ1bUYtZS04RkJJbjh6UGllbXd6WG1GanFrNUMxSFRWQnlKVzdnRmhzSXVwTnVNUnZoUFpIRzRoMzF5WDNtd3cxUTRTSg)).
