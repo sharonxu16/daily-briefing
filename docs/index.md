@@ -1,9 +1,9 @@
 ---
 tags:
-  - Macro/US_China_Tech
-  - Macro/Hormuz_Blockade
+  - Macro/EM_Hawkish_Rates
+  - Macro/Dollar_Squeeze
+  - Macro/AI_Tech_Risk
   - Asset/Gold
-  - Asset/JPY
   - Trade/Long_USD
 ---
 
@@ -11,71 +11,75 @@ tags:
 
 # 🌊 Macro Flux
 
-<small>Dec 3 5PM to Dec 4 8AM HKT</small>
+<small>Dec 4 8AM to Dec 4 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The dominant macro driver overnight was a sharp widening of the AI-tech risk premium after Nvidia’s founder conceded advanced chips reached China illicitly, hitting semiconductor-linked equities and amplifying a flight out of crypto into gold. A parallel dollar squeeze extended as yen weakness forced high-level US-Japan currency talks and US jobless claims printed at a generational low. Oil weakened despite another strike on an LNG carrier in the Middle East, signalling inventory buffers still trump geopolitical supply fear. The cross-market thread remains a two-speed trade: defensive haven demand in gold and the dollar against risk-off in crypto and chip beta.
+> The afternoon was dominated by two reinforcing macro shocks: an outsized `50bp` surprise rate hike from the Reserve Bank of India to `6%`, signalling more tightening, and a resurgent dollar at a 20-month high that knocked gold more than `2%` lower and reversed Asian equities. The Indian move lifted stocks and the rupee but hit bonds, while the Kospi reversed after flirting with bull-market territory and European tech fell on OpenAI slowdown fears. Oil extended declines as rising US supply and 2027 glut forecasts overwhelmed still-active Middle East shipping risks. The cross-market thread is tightening global and EM financial conditions colliding with an unstable AI/tech risk premium, leaving only the dollar and selected defensive or domestic-policy winners supported.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 AI-chip shock triggers crypto-to-gold rotation
+### 📌 RBI stuns with 50bp hike to 6%, signals more to come
 
 **Fact**
-Nvidia boss Jensen Huang has told US senators he believes the firm's AI chips were smuggled into China ([BBC](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo)). Under withering questioning from both Republican and Democratic senators on Thursday, Jensen Huang, chief executive of US chipmaker Nvidia, said he believed chips were diverted to China and disclosed further details about his relationship with a woman suspected of links to Chinese espionage ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls)). Nvidia fallout hastens global investor exodus from TSMC shares ([BBG](https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares)). Chinese internet companies could shift as much as `US$20 billion` a year in chip spending to domestic suppliers as tighter US export controls make it harder to buy advanced Nvidia processors and have chips fabricated overseas, according to Nomura ([SCMP](https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura)). Bitcoin's latest bear market may reflect a broader dynamic underway on Wall Street ([CNBC](https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html)). Gold rallied Thursday as bitcoin slid with investors weighing fresh warnings regarding security risks surrounding encryption systems ([CNBC](https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html)). US stocks were mixed after Nvidia CEO's Senate testimony ([WSJ](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw)).
+India’s central bank hiked rates by a sharper-than-expected `50 basis points` to `6%` as inflation risks rose ([CNBC](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)). The RBI extended tightening on back of strong economic growth, foreign inflows and rupee rebound ([FT](https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8)). Indian stocks and rupee rose as the central bank intensified its inflation fight with a `50-bp` rate hike, while bonds fell ([Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ)). The central bank signaled more to come ([BBG](https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration of US-China tech decoupling; new crypto-specific risk-off from AI encryption fears.
-> * **Transmission / Market Read**: Risk-premium channel favors **long gold** and **short TSMC-linked semiconductor beta** while crypto remains under pressure.
-> * **Watchpoint / Confidence**: Broadening into AI capex or Taiwan/Korea export proxies would confirm systemic spillover; Confidence: Medium.
+> * **Narrative change**: Acceleration of the hawkish central-bank theme, broadening from G3 to EM with a surprise RBI jumbo hike.
+> * **Transmission / Market Read**: Policy channel tightens Asian financial conditions; favors **long INR**, **short Indian duration**, and supports **Asia FX caution**.
+> * **Watchpoint / Confidence**: RBI follow-through guidance and any EM Asia policy response. Confidence: High due to multi-source confirmation.
 
-### 📌 Middle East shipping attacks keep oil risk two-sided
+### 📌 Dollar squeeze intensifies as gold reverses lower
 
 **Fact**
-**Middle East Gulf attacks top 150 following latest strike on LNG carrier** ([Lloyd's List](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbE5ZQlV1WGZBaFRFT2pVQnhxRUxRZDY4ckhydDNzc2V1Nk1fWXhXVjRSUFZidFJsWkk2a0R6TGdLLUdCaXowSWVaNXBmT3BlSE85R3owRWF1bEdEcldPWEJXNEhLTmVJMDA0NDNROUtkQXY1NGlrWVhwR0tJbl9iVDdydDRTVG1SbEpvQWN0R19jNUtLak9xUU14QW4)). **US blockade could slow salvage response in MEG, says Iran** ([Lloyd's List](https://news.google.com/rss/articles/CBMimAFBVV95cUxQOEVFcENzMVRhQmdmRElHTF9mck9oOFpPS25qX21FZDFBTWd2enRQcGJSbkpmNnR3d2V3VWRSV1IzS2JUcm5JMGhVN1ZNV0NySkFrN2dFVGhlY2dKQ0VXdDQzLXVEWEJ1MVEwa2FaaXU1cGRfNGhiNHdOTkUzdi1XVmR1VUhPei1GWVpPTWo3Vm5ycTU5UmhMaQ)). Oil prices fall as rising US inventories offset Middle East supply fears ([WSJ](https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWFXV2FxSTJUV29STnJYMGxDcFBJUl9ETVBoZHJBUGs3dExHZ0FYWk5WblRPZnl2ME9FWmFoMS1HMVFrbWIwMUgybWllUnZNMENxQ2FhOU1FVDQ3ZmpyLXpoeTdVSlNjRXMtNnJBVVluWWNoRjRfTDY2V3VnNUpuUG9BNW5NVXNIMkV3VXBQcTluTWd3bXBFWHBKek40YndWQ1FHa0RjbkIwb0RqcEN0Qk9FZ1Zxd3dTZjNqZXhNZw)). Global oil surplus to cap 2027 prices; restocking to limit downside ([S&P Global](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa3NHTkwxcTdIVUtPLXd2VENtU3gycHpnVjJORWV5OWdtdUprZFNiQUVta3UwUzJ4d1lscHhTcGdxbzNHZWFieWNPZTh0eS1saWlXdWN4WGNvQkNEeEdDaHp5eXZFcVJTdWREY1hHRF9DRF85N19QRnFFNFFYWklxR2kzb0dSai10NnZfTm4xLTlRQjBLMHI0WENvSUVoUEwzLTUyMmVLanNrWl9jZGV0RnZUX3NBVXc1WkFrM2RZaEtIZmtfcnNfQV9tOWhKamxwVE5ZeXBIZFdGX3Y1ckI3N3lEcw)).
+Gold drops over `2%` as resilient dollar drags prices ahead of US payrolls ([Reuters](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn)). Dollar heads for sixth weekly gain as bets on Fed tightening grow ([Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA)). Dollar at 20-month high, set for strong week with payrolls, rate hike on the horizon ([Investing](https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation of Hormuz risk premium despite oil fading on inventory buffers.
-> * **Transmission / Market Read**: Supply and risk-premium channel favors **long energy volatility** while capping **Brent** upside near term.
-> * **Watchpoint / Confidence**: New tanker or LNG strike, or an EIA draw, flips bias back to supply fear; Confidence: Medium.
+> * **Narrative change**: Reversal of gold’s prior AI-haven bid; dollar squeeze accelerates into payrolls.
+> * **Transmission / Market Read**: Rates and liquidity channel tighten; supports **long USD/Asia FX** and **short gold** near term.
+> * **Watchpoint / Confidence**: US nonfarm payrolls miss would invalidate dollar squeeze; otherwise extension. Confidence: High.
 
-### 📌 Dollar squeeze extends as yen slides and labor market stays tight
+### 📌 AI/tech risk premium spreads to Kospi and European tech
 
 **Fact**
-Bessent, Katayama hold currency talks after yen drops past `160` per dollar ([BBG](https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop)). Dollar on five-day win streak, yen on watch after Bessent and Katayama call ([Investing](https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219)). US jobless claims drop to lowest since 1960s in holiday week ([BBG](https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week)). Treasury yields stabilize at high levels ([WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ)). Sterling today: pound falls to lowest since April 2025 as dollar firms ([Investing](https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759)).
+Stocks drop as AI jitters return, bitcoin extends fall on encryption fear ([Reuters](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA)). South Korea’s Kospi reverses course to plunge after flirting with bull market territory ([CNBC](https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html)). European Stocks Drop as OpenAI Revenue Slowdown Weighs on Tech Shares ([BBG](https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment)). An earlier warning that US export controls could inadvertently strengthen Chinese rival Huawei Technologies was absent from Nvidia CEO Jensen Huang’s prepared remarks for a Senate hearing ([SCMP](https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration of hawkish G3 rates and dollar squeeze; yen slide now draws direct officials.
-> * **Transmission / Market Read**: Policy and liquidity channel favors **long USD/Asia FX**, **short JPY**, and **short GBP**.
-> * **Watchpoint / Confidence**: Friday US Nonfarm Payrolls and Fed meeting; yen intervention risk if USD/JPY extends beyond the cited `160` move; Confidence: Medium.
+> * **Narrative change**: Acceleration of AI/tech risk premium, broadening from US semis to Kospi and European tech.
+> * **Transmission / Market Read**: Risk-premium channel drags **Kospi** and tech beta; bid for **Chinese cybersecurity equities** persists.
+> * **Watchpoint / Confidence**: Watch Nvidia proxy stabilization and crypto liquidation breadth. Confidence: Medium due to headline-driven volatility.
 
 ---
 
 ## 🌍 Global Radar
 
-### 🏦 Central Banks
-- **Federal Reserve** — Trump says he received phone call from Warsh ahead of Fed meeting ([CNBC](https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html)).
-- **Monetary Authority of Singapore** — UOB Kay Hian, Azalea customers' assets safe following cybersecurity incidents: MAS ([CNA](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVFic2VBNUlXc1AtYU5kZ0d0dHo1VFZyQm9VRWdvUzVFYTVtc1QzdlYwbHZVRVY2NDlJd3ZvWXYzZUxpbzFYczU4TTI5WGtObV9MdXVWTE1EUXVGUnlMb01LSFdGYTgyQW5yUkdiS0hXSXRIb285eVQwX1l5SUZSaTZuRFVldWxuN0w0M2dUeW05VlBxQ2t1MmcxQlQydTdBZFlYbUxwQThOczMzdWc)).
+### 📊 Economic Indicators
+
+- Thai Inflation Slows to `3.1%`, Easing Pressure for Rate Hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-04/thai-inflation-slows-to-3-1-easing-pressure-on-central-bank)).
+- North Korea’s push to reassert state control over its economy by raising workers’ wages roughly 20-fold has triggered sharp market inflation and a steep depreciation of its currency. The US dollar was trading at around `59,000 North Korean won`, an increase of more than sevenfold over the same period ([SCMP](https://www.scmp.com/week-asia/economics/article/3376724/north-koreas-money-printing-spree-deepens-china-trade-reliance)).
 
 ### 🌐 Geopolitics & Policy
-- China vows to engage both US parties in Congress as chip curbs loom ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom)).
-- Pentagon’s tougher China mineral rules risk disrupting US weapons supply ([SCMP](https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply)).
-- Trump signs permit reform law to speed energy projects, streamline environmental reviews ([CNBC](https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html)).
+
+- U.S. lawmakers set to vote on shutting Chinese automakers out of American market ([CNBC](https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html)).
+- Germany's ties with Taiwan are not up to China, top diplomat in Taipei says ([Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxOenB2MDVzUm9XTC1sanlwRzBhekRVcU9oSWRtdEVnRndBc21yUkppZmtBREZUWWdZemp6aGhaNjF6a3pZbW02ZUsxQ2I2UHRnQl9iblRNdm44c1d6a3phRFZncWltczlwdFRXNUVZU3NLZkNWTGVvUEs2YV83RDY4bVdCcjZDZ2x1a3d2TDZaQ1JaUFA3TlNZZHl5STRVSG1uV1NQcERMV1ZGbG5CeU1UWXUtNENVQQ)).
+- Mapping `150 ship attacks` in Strait of Hormuz and beyond amid Iran-US war. The maritime incidents have been confirmed in and around the Strait of Hormuz, disrupting oil flow ([Al Jazeera](https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war)).
+- Trump’s Chips, Solar Materials Policy Exposes Reshoring Struggle ([BBG](https://www.bloomberg.com/news/articles/2026-12-04/trump-s-chips-solar-materials-policy-exposes-reshoring-struggle)).
 
 ### 🛢️ Commodities
-- Chevron raises 2027 capex by `$500M`, sees US oil output at over `2M boe/d` ([S&P Global](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1BCdWVHX3VuV3Jibnh0QUpVb0R5bENZZm1kZ2lBLWtrNmstMzc4QkF4QkJZX1UzN0tUTUJBUDZ5TktMQUdnOTJBNjFMVC15YjVVWjdMcmVXNE92d3kzUjZKQnJBcWZQRzVKcUt4Uk5NSFdUOUhuSlpNV0llRHFXV0NkSXVjME1zS2xFNXJlTmJ3RklQM2tsN0o1aU9xeS1NQUZwU3hnWE80R1lpVTZWWnUzVFJhbTRoeDBkYWd1d3VkR1l6LU8wTWdHQWRnNVNGd0RzN1FGMXpLMDlSX0pv)).
-- China property slump deepens steel demand concerns amid consumer pullback ([S&P Global](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUDhnbTVWTzlySGZhMV9NUnVOQjFFX1lCUmxkRHJFN09xRE1nWnZLWXB1eU5oZEx2d21SWmM5Qk1zeDdSa0p2TktONzYtelMtMjBVQ0hZNnhhcUNTS1cyX01XN3pUOUFhUTNOODNCSDVpT3VRdWZEdm5uMXFScklsY3RySW1Ma1l5eEVpcks2NklqcXM4STdEcHQ3VnNuNFZFNDNOMTk1eE9na3pvc1FCNk0wZUcxbGlUUkRoMTFPcUxpc2NTel9QZ0lodkhKcnJHWXIyTzN5ajVRUHJwUWl1aWx3)).
+
+- Oil extends decline as rising US supply offsets Middle East disruptions ([Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu)).
 
 ### 📈 Equities
-- HKEX weighs `15½-hour` trading day amid turf war over Nasdaq’s nearly round-the-clock plan ([SCMP](https://www.scmp.com/business/markets/article/3376740/hkex-weighs-15-1/2-hour-trading-day-amid-turf-war-over-nasdaqs-nearly-round-clock-plan)).
-- US stock exchanges prepare for 23-hour trading as Wall Street warns of risks ([BBG](https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks)).
+
+- Jefferies’ Wood Calls Year-End Stock Rally After AI Chip Rout ([BBG](https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout)).
+- Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says ([CNBC](https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html)).
 
 ---
 
@@ -86,41 +90,43 @@ No high-impact releases in the next 24 hours.
 ---
 
 ## 📚 Full Reading List
+
 - **BBG**
-  - [Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares](https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares)
-  - [Bessent, Katayama Hold Currency Talks After Yen Drops Past 160 Per Dollar](https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop)
-  - [US Jobless Claims Drop to Lowest Since 1960s in Holiday Week](https://www.bloomberg.com/news/articles/2026-12-03/us-jobless-claims-decline-to-lowest-since-1960s-in-holiday-week)
-  - [IMF Renews Warning to Central Banks Over ‘Fiscal Dominance’](https://www.bloomberg.com/news/newsletters/2026-12-03/imf-renews-warning-to-central-banks-over-fiscal-dominance)
-  - [Australia to See Reduced Government Revenue as Economy Slows](https://www.bloomberg.com/news/articles/2026-12-03/australia-to-see-reduced-government-revenue-as-economy-slows)
-  - [China Set to Map Out 2027 Economic Plans Under US Tech Pressure](https://www.bloomberg.com/news/articles/2026-12-03/china-set-to-map-out-2027-economic-plans-under-us-tech-pressure)
-  - [US Stock Exchanges Prepare for 23-Hour Trading as Wall Street Warns of Risks](https://www.bloomberg.com/news/features/2026-12-03/us-stock-exchanges-prepare-for-23-hour-trading-as-wall-street-warns-of-risks)
+  - [RBI Surprises With Jumbo India Rate Hike, Signals More to Come](https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-delivers-bigger-than-forecast-half-point-hike)
+  - [European Stocks Fall as OpenAI Slowdown Hits Tech Sentiment](https://www.bloomberg.com/news/articles/2026-12-04/european-stocks-fall-as-openai-slowdown-hits-tech-sentiment)
+  - [Oil Glut Seen by Macquarie After Year of ‘Head-Spinning’ Twists](https://www.bloomberg.com/news/articles/2026-12-04/oil-glut-seen-by-macquarie-as-banks-line-up-to-flag-2027-surplus)
+  - [Trump’s Chips, Solar Materials Policy Exposes Reshoring Struggle](https://www.bloomberg.com/news/articles/2026-12-04/trump-s-chips-solar-materials-policy-exposes-reshoring-struggle)
+  - [A Pre-Christmas BOE Rate Hike Comes Into Focus for Economists](https://www.bloomberg.com/news/articles/2026-12-04/a-pre-christmas-boe-rate-hike-comes-into-focus-for-economists)
+  - [Jefferies’ Wood Calls Year-End Stock Rally After AI Chip Rout](https://www.bloomberg.com/news/articles/2026-12-04/jefferies-wood-calls-year-end-stock-rally-after-ai-chip-rout)
+  - [Thai Inflation Slows to 3.1%, Easing Pressure for Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-04/thai-inflation-slows-to-3-1-easing-pressure-on-central-bank)
+
+- **Reuters**
+  - [India surprises with outsized hike, stays hawkish as inflation risks grow](https://news.google.com/rss/articles/CBMizgFBVV95cUxOX1ExVElCOGptSnllTFctYW9FSVMyNVVlS1h2NHBKUThUc1o2YXNsMmtEYjM5RnYzeG5zTHl4SDczbmtMc05yRmR0V2x1UnR6Zy1NMHNpY2tnTG83SXhPMGN5c2phTTYxUTFQLVJsU1libkh1SXZ5M1BnYkpZcEZOQkJPWE11cEpSMnZhRVZjWFlJZVRUbTNEaHgxb2lodWlncGlpSnB1a0ppby10YVJrS1pPSm9RY3Fza2ZUaFhwdlRTNERKM0MyNGhFQ3gyZw)
+  - [Indian stocks, rupee rise as central bank intensifies inflation fight with 50-bp rate hike, bonds fall](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMDRLNzlkUEttb2VuWUFCUTBLV2NndWxvd2pzb0FQN1lfRGtyTEF1WlZEVTVXSVBEMEZ5aFFlNlJDMWhHTFNteWxPakJlc0FCbUUyMHpyYWJ2Vy1RSkhPUlY5cFVxNUFPYzYxenNCc011WkdsSkhRaElIYW95UFFZTWdpU0xEckJ6V2ZEaklLMmtFdTJrMzZtVi1hY0gySlVjOUJOUVhxMXo5QQ)
+  - [Gold drops over 2% as resilient dollar drags prices ahead of US payrolls](https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn)
+  - [Dollar heads for sixth weekly gain as bets on Fed tightening grow](https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA)
+  - [Oil extends decline as rising US supply offsets Middle East disruptions](https://news.google.com/rss/articles/CBMixAFBVV95cUxOQXFxLXpxNXd0dFpjUmJrQXRvd3JGUko1MmhDalZrazNDOW9zaWg1QkN6cUtfVi1EdzF6TFFDcUhObVBoVGpQLW9ETTB4a2pWNFZYQXJxZWtMS21LSG15SEFackJZNWhERGQzME1rR2g5QzRRT2VQa0FfbU1KLXpZVU9jbjBDbjQ1UnlXZGxyQWdCNll0Z2lVYlAzcU04MDgybkV0bHN3dHoyVVlLVTA4eF9MWmduMXZGZDI0OFR1WndLcnJu)
+  - [Stocks drop as AI jitters return, bitcoin extends fall on encryption fear](https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA)
+  - [Germany's ties with Taiwan are not up to China, top diplomat in Taipei says](https://news.google.com/rss/articles/CBMitgFBVV95cUxOenB2MDVzUm9XTC1sanlwRzBhekRVcU9oSWRtdEVnRndBc21yUkppZmtBREZUWWdZemp6aGhaNjF6a3pZbW02ZUsxQ2I2UHRnQl9iblRNdm44c1d6a3phRFZncWltczlwdFRXNUVZU3NLZkNWTGVvUEs2YV83RDY4bVdCcjZDZ2x1a3d2TDZaQ1JaUFA3TlNZZHl5STRVSG1uV1NQcERMV1ZGbG5CeU1UWXUtNENVQQ)
+
 - **WSJ**
-  - [Oil Prices Fall as Rising U.S. Inventories Offset Middle East Supply Fears](https://news.google.com/rss/articles/CBMivwFBVV95cUxPLWFXV2FxSTJUV29STnJYMGxDcFBJUl9ETVBoZHJBUGs3dExHZ0FYWk5WblRPZnl2ME9FWmFoMS1HMVFrbWIwMUgybWllUnZNMENxQ2FhOU1FVDQ3ZmpyLXpoeTdVSlNjRXMtNnJBVVluWWNoRjRfTDY2V3VnNUpuUG9BNW5NVXNIMkV3VXBQcTluTWd3bXBFWHBKek40YndWQ1FHa0RjbkIwb0RqcEN0Qk9FZ1Zxd3dTZjNqZXhNZw)
-  - [U.S. Stocks Mixed After Nvidia CEO’s Senate Testimony](https://news.google.com/rss/articles/CBMimwFBVV95cUxQcy1LQWlvZGlyTkVOOF94VXFDSnhqcmtSSmhiUF93dkhGZU1xemg5OVRiZXhuRFgydjc0OXVVZndRSFAxeUtoSlMwdFJNWXpFUU5VRHlYQ2xaVzBPVmxPZTBXbVgyall0T04xSEJhRmhLVXpEOUVwZDZoWkE1U0F3NTJQZTl3TzlKOVlLd1JQb1luaHAtTl82c1dmZw)
-  - [Treasury Yields Stabilize at High Levels](https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNy1oWHBhYjF5aHlBVzJtODNuaWRuRXpENHFkaG5fTjFFa01ja0dZZlo4R0tyaUdYNU15NV9NU2xJUFZFNnVSdHRRdkdOY1B3emRDNG8yZTlIQmlFTEdZOE9TRVdneEZEREltQVBQRUIzclJnV3FKZGRLLWJhbjUtd2VVVVREVTFQVTgwYkdFaTFFMENtVlFTdko2c0FZTmhrVmtobDU4bDVKYVE2a0Q3M3dwTGxOaER3eDdJ)
-  - [Natural Gas Gains 3% After Storage Report](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOM2pNMGVucnZOZnBzdm9FZVl3dF9TTmdteThVZEhVLU9zcUF6cDQtTFZkMHM2cFFHRDNIbnBlbGR0S0Yydm1TblVpTTE4aWFQM1pfNVVxbm5IV1FlVEV4TG1UVXVaczJ5TWg4UkVMVVEtYWtRWlh3bmZaMTlGc0R1Rm10cmVOODdTRVdzYklOdzBvWlhXeHRtRFlqX1h2SWxtVEVzbUpwOTVPVFk)
+  - [Oil Muted as Positive Supply Signs Vie With War Risks](https://news.google.com/rss/articles/CBMirwFBVV95cUxQSTVhbGFRMkozY1RpUWpPRVZob0paNkQwRzl4MS1TQVBKaTdBZmJRNXJBYUhwQ3c2LThrMjdSRm82MHlaaXpPOUtBY1VLYmJEd2owMVhLS1cyYVdLdDN4ampuQzEtR3Z0MXRWSEZmMXFEbDFiMHJtU1EzaUNlTlpjYkRxc2VTR2FlUnVsU3ZoeFdyQ1RWZ05zb2c2YjNhUGJEbFRKaGJGWE85OG5ocXpv)
+
+- **FT**
+  - [India warns on inflation and makes biggest rate rise in four years](https://www.ft.com/content/95fa1e73-acfe-4cb2-aafd-48bea2a665a8)
+
 - **CNBC**
-  - [Bitcoin vs. AI: Inside the high-stakes competition for capital](https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html)
-  - [Gold jumps almost 3% as bitcoin slides on latest encryption panic](https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html)
-  - [Trump says he received phone call from Warsh ahead of Fed meeting](https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html)
-  - [Trump signs permit reform law to speed energy projects, streamline environmental reviews](https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html)
+  - [India’s central bank hikes rates by a sharper-than-expected 50 basis points as inflation risks rise](https://www.cnbc.com/2026/12/04/rbi-india-rates-economy-inflation.html)
+  - [South Korea's Kospi reverses course to plunge after flirting with bull market territory](https://www.cnbc.com/2026/12/04/south-korea-kospi-bull-market-.html)
+  - [U.S. lawmakers set to vote on shutting Chinese automakers out of American market](https://www.cnbc.com/2026/12/03/china-automakers-byd-car-ban-congress-.html)
+  - [Traders are placing multimillion-dollar bets on a year-end stock market melt-up, Susquehanna says](https://www.cnbc.com/2026/12/04/traders-bets-stock-market-gains-susquehanna.html)
+
 - **SCMP**
-  - [US senators attack Jensen Huang as he responds to questions on security risks, affairs](https://www.scmp.com/news/china/diplomacy/article/3376776/nvidia-ceo-jensen-huang-testifies-us-house-committee-over-chip-export-controls)
-  - [US export curbs could push US$20 billion of China AI chip spending to local firms: Nomura](https://www.scmp.com/tech/tech-war/article/3376733/us-export-curbs-could-push-us20-billion-china-ai-chip-spending-local-firms-nomura)
-  - [China vows to engage both US parties in Congress as chip curbs loom](https://www.scmp.com/news/china/diplomacy/article/3376787/china-vows-engage-both-us-parties-congress-chip-curbs-loom)
-  - [Pentagon’s tougher China mineral rules risk disrupting US weapons supply](https://www.scmp.com/news/china/military/article/3376715/friendly-fire-pentagons-tougher-china-mineral-rules-risk-disrupting-us-weapons-supply)
-  - [HKEX weighs 15½-hour trading day amid turf war over Nasdaq’s nearly round-the-clock plan](https://www.scmp.com/business/markets/article/3376740/hkex-weighs-15-1/2-hour-trading-day-amid-turf-war-over-nasdaqs-nearly-round-clock-plan)
-- **BBC**
-  - [Jensen Huang says AI chips were smuggled into China in bruising Senate hearing](https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo)
-- **CNA**
-  - [UOB Kay Hian, Azalea customers' assets safe following cybersecurity incidents: MAS](https://news.google.com/rss/articles/CBMirgFBVV95cUxNVVFic2VBNUlXc1AtYU5kZ0d0dHo1VFZyQm9VRWdvUzVFYTVtc1QzdlYwbHZVRVY2NDlJd3ZvWXYzZUxpbzFYczU4TTI5WGtObV9MdXVWTE1EUXVGUnlMb01LSFdGYTgyQW5yUkdiS0hXSXRIb285eVQwX1l5SUZSaTZuRFVldWxuN0w0M2dUeW05VlBxQ2t1MmcxQlQydTdBZFlYbUxwQThOczMzdWc)
-- **Investing.com**
-  - [Dollar on five-day win streak, yen on watch after Bessent and Katayama call](https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219)
-  - [Sterling today: Pound falls to lowest since April 2025 as dollar firms](https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759)
-- **S&P Global**
-  - [Global oil surplus to cap 2027 prices; restocking to limit downside: panel](https://news.google.com/rss/articles/CBMi4wFBVV95cUxQa3NHTkwxcTdIVUtPLXd2VENtU3gycHpnVjJORWV5OWdtdUprZFNiQUVta3UwUzJ4d1lscHhTcGdxbzNHZWFieWNPZTh0eS1saWlXdWN4WGNvQkNEeEdDaHp5eXZFcVJTdWREY1hHRF9DRF85N19QRnFFNFFYWklxR2kzb0dSai10NnZfTm4xLTlRQjBLMHI0WENvSUVoUEwzLTUyMmVLanNrWl9jZGV0RnZUX3NBVXc1WkFrM2RZaEtIZmtfcnNfQV9tOWhKamxwVE5ZeXBIZFdGX3Y1ckI3N3lEcw)
-  - [Chevron raises 2027 capex by $500M, sees US oil output at over 2M boe/d](https://news.google.com/rss/articles/CBMi3wFBVV95cUxQV1BCdWVHX3VuV3Jibnh0QUpVb0R5bENZZm1kZ2lBLWtrNmstMzc4QkF4QkJZX1UzN0tUTUJBUDZ5TktMQUdnOTJBNjFMVC15YjVVWjdMcmVXNE92d3kzUjZKQnJBcWZQRzVKcUt4Uk5NSFdUOUhuSlpNV0llRHFXV0NkSXVjME1zS2xFNXJlTmJ3RklQM2tsN0o1aU9xeS1NQUZwU3hnWE80R1lpVTZWWnUzVFJhbTRoeDBkYWd1d3VkR1l6LU8wTWdHQWRnNVNGd0RzN1FGMXpLMDlSX0pv)
-  - [China property slump deepens steel demand concerns amid consumer pullback](https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUDhnbTVWTzlySGZhMV9NUnVOQjFFX1lCUmxkRHJFN09xRE1nWnZLWXB1eU5oZEx2d21SWmM5Qk1zeDdSa0p2TktONzYtelMtMjBVQ0hZNnhhcUNTS1cyX01XN3pUOUFhUTNOODNCSDVpT3VRdWZEdm5uMXFScklsY3RySW1Ma1l5eEVpcks2NklqcXM4STdEcHQ3VnNuNFZFNDNOMTk1eE9na3pvc1FCNk0wZUcxbGlUUkRoMTFPcUxpc2NTel9QZ0lodkhKcnJHWXIyTzN5ajVRUHJwUWl1aWx3)
-- **Lloyd's List**
-  - [Middle East Gulf attacks top 150 following latest strike on LNG carrier](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbE5ZQlV1WGZBaFRFT2pVQnhxRUxRZDY4ckhydDNzc2V1Nk1fWXhXVjRSUFZidFJsWkk2a0R6TGdLLUdCaXowSWVaNXBmT3BlSE85R3owRWF1bEdEcldPWEJXNEhLTmVJMDA0NDNROUtkQXY1NGlrWVhwR0tJbl9iVDdydDRTVG1SbEpvQWN0R19jNUtLak9xUU14QW4)
-  - [US blockade could slow salvage response in MEG, says Iran](https://news.google.com/rss/articles/CBMimAFBVV95cUxQOEVFcENzMVRhQmdmRElHTF9mck9oOFpPS25qX21FZDFBTWd2enRQcGJSbkpmNnR3d2V3VWRSV1IzS2JUcm5JMGhVN1ZNV0NySkFrN2dFVGhlY2dKQ0VXdDQzLXVEWEJ1MVEwa2FaaXU1cGRfNGhiNHdOTkUzdi1XVmR1VUhPei1GWVpPTWo3Vm5ycTU5UmhMaQ)
+  - [Huawei warning missing from Jensen Huang’s Senate remarks, as chip scrutiny grows](https://www.scmp.com/tech/tech-war/article/3376815/huawei-warning-missing-jensen-huangs-senate-remarks-chip-scrutiny-grows)
+  - [North Korea’s money-printing spree deepens China trade reliance](https://www.scmp.com/week-asia/economics/article/3376724/north-koreas-money-printing-spree-deepens-china-trade-reliance)
+
+- **Al Jazeera**
+  - [Mapping 150 ship attacks in Strait of Hormuz and beyond amid Iran-US war](https://www.aljazeera.com/news/2026/12/4/mapping-150-ship-attacks-in-strait-of-hormuz-and-beyond-amid-iran-us-war)
+
+- **Investing**
+  - [Dollar at 20-mth high, set for strong week with payrolls, rate hike on the horizon](https://www.investing.com/news/forex-news/dollar-at-20mth-high-ahead-of-payrolls-test-asia-fx-falls-on-rate-hike-jitters-5066151)
