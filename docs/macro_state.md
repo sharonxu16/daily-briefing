@@ -1,22 +1,23 @@
-# Macro State — Last updated: 2026-12-03
+# Macro State — Last updated: 2026-12-04
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Hormuz/Middle East risk premium** — Status: Confirmation; escalation widens to Riyadh but oil fades on inventory builds, keeping risk premium two-sided; next trigger further Houthi or tanker strikes and EIA data.
-- **US-China decoupling beyond chips** — Status: Acceleration; Nvidia lawyer contradiction, automaker vote, biotech investment curbs broaden pressure; next trigger Senate hearing and House vote.
-- **Hawkish G3 rates and dollar squeeze** — Status: Acceleration; ECB December hike signal and yen intervention scrutiny reinforce dollar; next trigger US payrolls/Fed and MoF response.
-- **China supportive policy with AI financing caveat** — Status: New; PBOC signals supportive policy while warning on risky AI financing; next trigger PBOC operations or AI financing rules.
+- **AI-driven crypto-to-gold rotation** — Status: New; AI encryption fears hit Bitcoin and drive haven gold bid; next trigger further AI security warnings or crypto liquidations.
+- **US-China tech decoupling beyond chips** — Status: Acceleration; Nvidia Huang admission and TSMC exodus broaden tech supply chain risk; next trigger China/US congressional follow-through.
+- **Hawkish G3 rates and dollar squeeze** — Status: Acceleration; dollar extends win streak, yen past 160, tight US labor data; next trigger US Nonfarm Payrolls/Fed.
+- **Hormuz/Middle East risk premium** — Status: Confirmation; LNG carrier strikes continue but oil fades on ample inventories; next trigger new tanker/strike or EIA draw.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Further Houthi missile or tanker attacks; Hormuz export disruption.
-- Nvidia Senate hearing and lawyer contradiction fallout; automaker/biotech votes.
-- US payrolls and Fed decision.
-- Japan yen intervention if dollar squeeze extends.
-- ECB December hike follow-through after Rehn.
+- New LNG carrier or tanker attack in Middle East Gulf; salvage/blockade escalation.
+- US November Nonfarm Payrolls and Fed meeting/communiqué.
+- Japan MOF yen intervention if dollar squeeze extends beyond the cited `160` move.
+- TSMC/Nvidia supply chain spill to Taiwan/Korea equities and FX.
+- Crypto liquidation breadth and gold consolidation after the AI-driven rally.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will oil weakness persist despite Middle East escalation, signaling supply buffer dominance?
-- Does Washington’s push from chips to autos/biotech broaden China investment restrictions?
-- Will dollar rally require payrolls/Fed validation or will intervention cap yen weakness?
+- Will Bitcoin's weakness broaden into wider risk-off or stay isolated to crypto?
+- Does the Nvidia/TSMC fallout spill into Asian tech FX (TWD, KRW) given dollar strength?
+- Will Fed/payrolls validate further dollar gains or trigger yen intervention?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- `20-month` high dollar level keeps yen under intervention watch ([Investing](https://www.investing.com/news/forex-news/dollar-hits-20mth-high-on-rate-hike-bets-yen-on-intervention-watch-5063219)).
+- `USD/JPY` above `160` triggered high-level US-Japan currency talks ([BBG](https://www.bloomberg.com/news/articles/2026-12-03/bessent-katayama-discuss-markets-in-call-after-latest-yen-drop)).
+- `GBP/USD` lowest since April 2025 as dollar firms ([Investing](https://www.investing.com/news/forex-news/sterling-today-pound-falls-to-lowest-since-april-2025-as-dollar-firms-5063759)).
