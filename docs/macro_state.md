@@ -1,26 +1,26 @@
 # Macro State — Last updated: 2026-12-05
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **US payrolls miss versus Fed hike path** — Status: New; soft hiring with unemployment falling to `4%` complicates but does not derail expected Fed hikes; next December FOMC 2027 guidance.
-- **AI/tech and China chip risk premium** — Status: Acceleration; Nvidia `8%` slide, OpenAI revenue weakness, Huang China smuggling admission and Senate scrutiny widen tech risk; next hearing fallout or chip stabilization.
-- **Crypto encryption-driven risk shock** — Status: New; bitcoin below `$42,000` on AI-driven encryption fears and NSA warning; next stablecoin redemption or Trump Media collateral event.
-- **Hawkish G3/EM rates and dollar squeeze** — Status: Confirmation; Fed hikes, ECB restrictive risk, Canada near certain hike support global tightening; next FOMC, ECB, BoC decisions.
+- **Strait of Hormuz escalation and dialogue** — Status: Acceleration; kinetic F-16 incident near Hormuz with Iran offering dialogue keeps energy and Asia FX risk premium live; next commercial shipping disruption or official negotiation signal.
+- **Oil demand softness versus war premium** — Status: New; Saudi Arabia cut all official prices to Asia for January 2027, signaling weak physical demand against geopolitical supply risk; next Brent response to Hormuz threats or Asian refinery demand.
+- **TSMC capex reversal** — Status: Reversal; TSMC says it has not increased investment in Arizona factory, reducing semiconductor capex momentum; next TSMC or Arizona clarification and supplier order guidance.
+- **Fed hike cycle with soft labor data** — Status: Confirmation; payrolls miss with unemployment at 4% keeps FOMC rate path intact; next December FOMC statement and 2027 guidance.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
+- Commercial tanker attack or Hormuz navigation warning in next 24-72 hours.
+- Iran-US dialogue follow-up or concrete de-escalation signal.
+- Asian refinery tenders or cargo allocations confirming Saudi OSP-cut demand signal.
+- TSMC or Arizona investment clarification and semiconductor supplier capex guidance.
 - December FOMC statement and 2027 rate path signaling.
-- Nvidia/OpenAI stabilization and Senate China chip hearing follow-through.
-- Stablecoin redemptions or forced Trump Media crypto collateral liquidation.
-- F-16/Iran incident and any new Strait of Hormuz or tanker disruption.
-- ECB and Bank of Canada policy decisions after current tightening guidance.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Does the US payrolls miss alter FOMC communication even as market pricing and surveys retain hikes?
-- Does AI/chip and China export scrutiny spread to Korea/Taiwan listed tech or Asia semiconductor FX beta?
-- Is the crypto encryption rout self-contained or an early broader liquidity shock via stablecoin/collateral channels?
+- Does the Saudi OSP cut reflect genuine Asia oil demand slowdown or market-share competition?
+- Is the TSMC denial specific to Arizona or a broader reduction in US expansion plans?
+- Can the Hormuz military incident stay contained without disrupting commercial shipping?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- US payrolls fell `6,000` in November versus `86,000` expected, unemployment `4%` ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3376924/us-economy-sheds-6000-jobs-november-missing-expectations)).
-- Nvidia slid `8%` on filing concerns ([BBG](https://www.bloomberg.com/news/videos/2026-12-04/nvidia-slides-as-anthropic-surges-closing-bell-video)).
-- Bitcoin below `$42,000` on AI-driven encryption fears ([BBG](https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears)).
-- OECD expects UK GDP to expand `1.6%` this year despite Iran war ([FT](https://www.ft.com/content/5c1f846f-1999-46c4-bf54-650f5dca1ad0)).
-- TSMC additional `$100 billion` US investment ([Reuters](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNYm5lTTVLMzRxbmZQQXNUSkJQZER0bkRYZktnUFhYcVA4LUpoZXZ5UG1uLUdiaWdQb1RuNTF4bXU4amt5QnBHaHNwakMtZi1xS3pjdnV5MEpZOHNjY1Ztb2lwa0g5d3dvTDI5VkNoX1pvVzN3S1RwSEJTalNaY3VCUDNTNGl3M2cyeS1nQlRwYTliaXNqM3JtcXlOX1N0aWF1blMzNnMyUHdHUDNfc3p3aFdzYUdScnpnaVBJ)).
+- Saudi Arabia cut all official selling prices to Asia for January 2027, a physical oil demand signal ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027)).
+- US F-16 downed over Strait of Hormuz, pilot rescued, raising but not confirming energy supply risk ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot)).
+- At least `30` miners taken hostage at Reko Diq copper-gold project in Pakistan, supply risk for copper and gold ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq)).
+- TSMC Arizona factory investment status: no increase, semiconductor capex sentiment ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13)).
+- US defense budget proposal of `US$1.5 trillion` for China and technology competition ([SCMP](https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations)).
