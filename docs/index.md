@@ -1,83 +1,73 @@
 ---
 tags:
   - Macro/Hormuz_Blockade
-  - Macro/Oil_Demand
   - Asset/Brent
-  - Asset/TSMC
-  - Trade/Short_Brent
+  - Asset/Copper
+  - Trade/Long_Brent
+  - Trade/Short_Asia_FX
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 5 8AM to Dec 5 5PM HKT</small>
+<small>Dec 5 5PM to Dec 6 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The afternoon is dominated by a kinetic escalation near the Strait of Hormuz after a US F-16 went down and the pilot was rescued, while Iran both blamed friendly fire and signaled readiness for dialogue. In the physical oil market, Saudi Arabia cut all official prices to Asia for January 2027, a demand-softness signal that collides with the war-risk premium. TSMC denied increasing investment in its Arizona factory, cooling the semiconductor capex narrative and checking tech sentiment. The cross-market thread is a push-pull between geopolitical supply risk and evidence of soft physical demand, with Asia chip beta losing conviction.
+> A serious escalation in the Strait of Hormuz dominates risk pricing after Iranian naval forces said five oil tankers caught fire in the waterway and an Indian-flagged tanker was attacked off the UAE, broadening the threat from a military incident to commercial shipping. The earlier F-16 downing near Iran is confirmed as non-fatal, but the tanker fires push oil supply risk premium higher even amid lingering soft physical demand signals. A separatist attack on Barrick’s Reko Diq copper-gold mine killed at least five people and took hostages, adding a second commodity supply shock across metals. Separately, the Fed and Bank of Canada are set to kick off year-end rate hikes despite an unexpected drop in US employment, keeping front-end yields supported. The cross-market thread is a simultaneous repricing of supply risk in energy and metals against a still-hawkish DM rate path, leaving Asia FX vulnerable to higher oil and a stronger dollar.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 US-Iran tensions rise around Hormuz as Iran signals dialogue
+### 📌 Strait of Hormuz tanker fires widen commercial shipping risk
 
 **Fact**
-US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot)). President Donald Trump says the pilot is in ‘great shape’, though it remains unclear if the jet was shot down or suffered a mechanical fault ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot)). US F-16 pilot in good condition after fighter downed near Iran, US military says ([Reuters 1](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E)). F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat ([WSJ](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp)). Iran says the US fighter jet was downed by friendly fire from another F-16 ([Al Jazeera 1](https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape)). Iran war live: Tehran claims another US F-16 downed US jet near Hormuz ([Al Jazeera 2](https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night)). Iranian president says Iran is ready for dialogue with US ([Reuters 2](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDZXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj)).
+**Five oil tankers caught fire in the Strait of Hormuz**, with Iran’s IRGC naval forces saying the vessels were transporting crude oil illicitly and using “unauthorised routes” ([Al Jazeera 1](https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says)). An **Indian-flagged tanker was attacked off a UAE port** and its crew is safe ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe)). The US F-16 pilot is in good condition after the fighter was downed near Iran, the US military said ([Reuters](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E)). At least `82` US aircraft have been lost or damaged since the US-Israel war on Iran began in February, mostly drones ([Al Jazeera 2](https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war)). A Chinese captain’s guide for cargo ships navigating the Strait of Hormuz says to fly the Chinese flag, switch to BeiDou and speak Chinese when safely passing through the waterway ([SCMP](https://www.scmp.com/news/china/science/article/3376835/chinese-captains-guide-cargo-ships-navigating-strait-hormuz)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because a kinetic incident near Hormuz adds to existing US-Iran risk, while the Iranian dialogue offer tempers the escalation.
-> * **Transmission / Market Read**: Risk-premium channel; if Hormuz transit is threatened, this favors **long gold** and **long USD/Asia FX** on risk-off.
-> * **Watchpoint / Confidence**: Any commercial tanker attack or Hormuz navigation warning in the next 24-72 hours; Confidence: Medium due to contradictory attribution and no confirmed shipping impact.
+> * **Narrative change**: Acceleration; today’s tanker fires and tanker attack broaden the prior military incident into direct commercial shipping disruption.
+> * **Transmission / Market Read**: Risk-premium and chokepoint channels favor **long Brent** and **short Asia FX** until routing normalizes.
+> * **Watchpoint / Confidence**: Watch for rerouting advisories, further tanker attacks, or insurance spikes; Confidence: High given cross-source confirmation.
 
----
-
-### 📌 Saudi Arabia cuts Asia selling prices into soft demand
+### 📌 Pakistan Reko Diq mine attack escalates copper-gold supply risk
 
 **Fact**
-Saudi Arabia Cuts All Oil Prices to Asia for January 2027 ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027)).
+At least `5` people were killed in a separatist attack on Pakistan’s copper mine ([FT](https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98)). Foreign hostages were held following the assault on the Reko Diq project, part-owned by Canada’s Barrick ([FT](https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98)). Nine people were killed in an attack by Baloch separatists on the Reko Diq gold and copper mine in Pakistan ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine)). Pakistan’s government said security forces killed all terrorists after eight hostages died in a mining camp attack; the three foreign employees killed by the attackers included one Australian and two South Africans ([SCMP](https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New because an official Saudi pricing decision signals soft Asian physical demand independent of the Hormuz war premium.
-> * **Transmission / Market Read**: Growth and inflation channel; lower official prices favor **short Brent** and **long Asia refining margins**.
-> * **Watchpoint / Confidence**: Watch for Asian refinery tenders or cargo allocation in the next 24-72 hours to confirm demand softness; Confidence: Medium because the headline lacks magnitude.
+> * **Narrative change**: Acceleration; Reko Diq shifts from hostage-taking to confirmed killings at a major copper-gold asset.
+> * **Transmission / Market Read**: Commodity supply-risk channel supports **long copper** and **long gold** on output fears.
+> * **Watchpoint / Confidence**: Watch for Barrick production guidance or mine closure statements; Confidence: Medium due conflicting casualty counts.
 
----
-
-### 📌 TSMC denies Arizona investment increase
+### 📌 Fed and Bank of Canada set for year-end hikes despite US job losses
 
 **Fact**
-TSMC says it has not increased investment in Arizona factory ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13)).
+Fed, Bank of Canada Set to Raise Rates as Central Banks Tackle Inflation ([BBG 1](https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes)). US employers cut jobs unexpectedly in November ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal because TSMC publicly denies increased Arizona investment after the market had focused on expanded US capex.
-> * **Transmission / Market Read**: Capital-expenditure channel; reduced US expansion tilts toward **lower Taiwan semiconductor capex premium** and **short Taiwan chip equity beta**.
-> * **Watchpoint / Confidence**: TSMC or Arizona government clarification in the next 24-72 hours; if supplier orders weaken, semis lead Asia lower; Confidence: Medium.
+> * **Narrative change**: Confirmation; Fed and Bank of Canada hike path remains intact despite unexpected US employer job cuts.
+> * **Transmission / Market Read**: Policy-rate channel favors **higher front-end yields** and **USD strength** on hawkish repricing.
+> * **Watchpoint / Confidence**: Watch central bank statements and 2027 guidance for acknowledgment of soft labor; Confidence: High.
 
 ---
 
 ## 🌍 Global Radar
 
+### 🏦 Central Banks
+
+- **Philippines central bank** — Philippine Central Bank Chief Keeps Door Open to Further Hike ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further)).
+
 ### 🌐 Geopolitics & Policy
 
-- Trump pushes for approval of `US$1.5 trillion` defence budget to counter China, other nations ([SCMP](https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations)).
-- Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite ([SCMP](https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite)).
-
-### 🛢️ Commodities
-
-- At least `30` miners have reportedly been taken hostage from the Reko Diq mining project in Pakistan’s Balochistan ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq)).
-- The separatist Balochistan Liberation Front (BLF) has claimed responsibility for the attack ([Al Jazeera](https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine)).
-- Energy security reshapes global oil, gas markets amid geopolitical conflicts: ETRI ([S&P Global](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQam9fM1BqQnQ0cko5T01nUV8zUXhpUzI0dUk4cTd3YmdhalphQ0dpVzM2QUdCWEtNcm9JcDc5Vm1GQngxRTBqQUxyU3pHTkx1V0VONVNwWVkyLTFSR3BEMW1PNkF3YU9LNHRuTHEwN3V2WDFUXy1KeDZOTl9DeUhreUk0bVg1VTFVVnBHWDZjUGhFVDRtZVJkSzhyNld1M0xPWHcxX1J1by1CZUVfYzZGeDVuN25jQnBZWTlCdzdjZkhPUTRZQ3NlNzdjOG82amVrQlpPeEVGZ2xQZUZkWFZPQjBrVmU5YUxiVEcwUk93)).
-
-### 📈 Equities
-
-- Trump administration policies and market concentration risks push investors towards Europe and emerging markets ([FT](https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a)).
+- China says it used water cannon against Philippine vessel in South China Sea ([Reuters](https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53)).
+- As Japan’s military build-up gains steam, analysts say it may be hard to reverse ([SCMP](https://www.scmp.com/news/china/military/article/3376976/japans-military-build-gains-steam-analysts-say-it-may-be-hard-reverse)).
 
 ---
 
@@ -90,35 +80,20 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Saudi Arabia Cuts All Oil Prices to Asia for January 2027](https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027)
-  - [Investors Ditched Bullish European Stocks Call and Got Burned](https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned)
-
+  - [Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe](https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe)
+  - [Fed, Bank of Canada to Kick Off Year-End Round of Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes)
+  - [World Economy Latest: US Employers Cut Jobs Unexpectedly in November](https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november)
+  - [Philippine Central Bank Chief Keeps Door Open to Further Hike](https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further)
 - **Reuters**
   - [US F-16 pilot in good condition after fighter downed near Iran, US military says](https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E)
-  - [Iranian president says Iran is ready for dialogue with US](https://news.google.com/rss/articles/CBMirAFBVV95cUxPMlVHUWZBQXhDTEttTXJJRUY5N050QnJaN3NEZXhKYVFjMUItSll1alo0MGRxQ25meG11R0ZycWlTRmJIVEhHX2paanZ0R2ljTnZONXk5OGFaVldmNXRoRWROSDBpa0VZbU5FR2lIUUZ4eHRDdUFnZFd0N3p1VXRDWmZZOEdZd3BYU0ZJNzdGUnptSXlDZXQ2Q2lpNmxOSHRsLXdlUUVuQlduQzBj)
-  - [TSMC says it has not increased investment in Arizona factory](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13)
-  - [China-linked hackers used AI to breach US agencies, NYT reports](https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR)
-  - [Militants attack Barrick gold mine in Pakistan, take foreign hostages](https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3VYplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ)
-
-- **WSJ**
-  - [F-16 Goes Down Near Iran, Pilot Rescued by Drone Boat](https://news.google.com/rss/articles/CBMioAFBVV95cUxNSHdiSFE3UzliOTd0NkJuTG85ZFlVcVEtbWxqMVNpVGo5OWphdlctU2ZPY0l4V3hPMjllbzRDaHg5dEo0ZjQyRkNRX1NoTmF5SGFPQ3d4S3JadnNKSGdXMnhvb3ZwX2l6RzAtQmdRYzNQTlFQMkFmck9UVzFoM25XMjNGbW5obFNjeUp2aVdjeUVFaFZyUm1hMjE3ZjJCbzhp)
-
+  - [China says it used water cannon against Philippine vessel in South China Sea](https://news.google.com/rss/articles/CBMivgFBVV95cUxORHZkZGJpRW1hRGlzVUJHVGtYb3JLMmFrbUpEMVphOVVGQ00zTXNMZ1lKU1R4aDBITElveGVVa1BkMVFUN2xQcW9JanFveXhuQlhSZ0ZnTFZMaFVPX3FTU0hoVEJxMTluSW9PeHdHRWx0dUJTLU14dHB5eElPdXZhcDJPNERiLUxaVVdhcTliZDh5aE0zRmxGc1FJOGdDanZVanZCaG9zeExGZFJYLVJYaGpZcXJhMTctWWtGMG53)
 - **FT**
-  - [Global pension plans shift away from US assets](https://www.ft.com/content/82d522b8-979d-40cb-b563-714e69a2e72a)
-
+  - [At least 5 killed in separatist attack on Pakistan copper mine](https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98)
 - **SCMP**
-  - [US F-16 goes down over Strait of Hormuz, drone boat helps rescue the pilot](https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot)
-  - [Trump pushes for approval of US$1.5 trillion defence budget to counter China, other nations](https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations)
-  - [Malaysia and Singapore push joint economic zone as US tariffs, chip curbs bite](https://www.scmp.com/week-asia/politics/article/3376963/malaysia-and-singapore-push-joint-economic-zone-us-tariffs-chip-curbs-bite)
-
+  - [A Chinese captain’s guide for cargo ships navigating the Strait of Hormuz](https://www.scmp.com/news/china/science/article/3376835/chinese-captains-guide-cargo-ships-navigating-strait-hormuz)
+  - [Pakistan says all terrorists killed after 8 hostages die in mining camp attack](https://www.scmp.com/news/asia/south-asia/article/3376991/pakistan-says-all-terrorists-killed-after-8-hostages-die-mining-camp-attack)
+  - [As Japan’s military build-up gains steam, analysts say it may be hard to reverse](https://www.scmp.com/news/china/military/article/3376976/japans-military-build-gains-steam-analysts-say-it-may-be-hard-reverse)
 - **Al Jazeera**
-  - [Trump says pilot of F-16 jet downed near Strait of Hormuz ‘in good shape’](https://www.aljazeera.com/news/2026/12/5/us-f-16-jet-crashes-near-strait-of-hormuz-trump-says-pilot-in-good-shape)
-  - [Iran war live: Tehran claims another US F-16 downed US jet near Hormuz](https://www.aljazeera.com/news/liveblog/2026/12/5/iran-war-live-yemens-houthis-target-riyadh-for-third-consecutive-night)
-  - [At least 5 killed as fighters take hostages at Pakistani copper-gold mine](https://www.aljazeera.com/news/2026/12/5/armed-fighters-take-foreign-hostages-at-pakistans-barrick-copper-gold-mine)
-  - [Baloch separatists take hostages from Reko Diq copper mine in Pakistan](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq)
-
-- **S&P Global**
-  - [France seeks sanctions on fuel shipments to Russia: minister](https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ29yNzVKSi1sTlozZ1h1NWFkQnE5cThFMkU4czBIeEV0VV9hNnQtMkdlaVo2RUhZUF8tNmdiRU5oOWkyVTJjRmhCWnJ3WkpHbnYyZU9XOGkzbm8wQ1BPcEQwOTV2WC1aLVNqMERmQV9zVk0yYl9KNFVDcjFMbFhMaDFZQzgteFZHendKdEJCQzVyMjZJTlJWRDA5UGJSZVNKM1Bud0FvZzl5SWt5bG1EVjRCN2lDc0dRMVhJR0JPZ09OQmwtRXNNY0pBSXNNemRPaWJj)
-  - [Energy security reshapes global oil, gas markets amid geopolitical conflicts: ETRI](https://news.google.com/rss/articles/CBMi7gFBVV95cUxQam9fM1BqQnQ0cko5T01nUV8zUXhpUzI0dUk4cTd3YmdhalphQ0dpVzM2QUdCWEtNcm9JcDc5Vm1GQngxRTBqQUxyU3pHTkx1V0VONVNwWVkyLTFSR3BEMW1PNkF3YU9LNHRuTHEwN3V2WDFUXy1KeDZOTl9DeUhreUk0bVg1VTFVVnBHWDZjUGhFVDRtZVJkSzhyNld1M0xPWHcxX1J1by1CZUVfYzZGeDVuN25jQnBZWTlCdzdjZkhPUTRZQ3NlNzdjOG82amVrQlpPeEVGZ2xQZUZkWFZPQjBrVmU5YUxiVEcwUk93)
-
----
+  - [Five oil tankers catch fire in Strait of Hormuz, Iran says](https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says)
+  - [As F-16 downed near Hormuz, how many US aircraft impacted in Iran war?](https://www.aljazeera.com/news/2026/12/5/as-f-16-downed-near-hormuz-how-many-us-aircraft-impacted-in-iran-war)
+  - [Nine killed in Baloch separatist attack on Pakistan mine](https://www.aljazeera.com/video/newsfeed/2026/12/5/nine-killed-in-baloch-separatist-attack-on-pakistan-mine)

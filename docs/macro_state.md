@@ -1,26 +1,26 @@
-# Macro State — Last updated: 2026-12-05
+# Macro State — Last updated: 2026-12-06
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Strait of Hormuz escalation and dialogue** — Status: Acceleration; kinetic F-16 incident near Hormuz with Iran offering dialogue keeps energy and Asia FX risk premium live; next commercial shipping disruption or official negotiation signal.
-- **Oil demand softness versus war premium** — Status: New; Saudi Arabia cut all official prices to Asia for January 2027, signaling weak physical demand against geopolitical supply risk; next Brent response to Hormuz threats or Asian refinery demand.
-- **TSMC capex reversal** — Status: Reversal; TSMC says it has not increased investment in Arizona factory, reducing semiconductor capex momentum; next TSMC or Arizona clarification and supplier order guidance.
-- **Fed hike cycle with soft labor data** — Status: Confirmation; payrolls miss with unemployment at 4% keeps FOMC rate path intact; next December FOMC statement and 2027 guidance.
+- **Strait of Hormuz commercial shipping under attack** — Status: Acceleration; five oil tankers burned and an Indian-flagged tanker was attacked off UAE, direct physical oil and war-risk insurance repricing; next routing advisory or further tanker traffic disruption.
+- **Fed and Bank of Canada year-end hike with soft US payrolls** — Status: Confirmation; Fed and Bank of Canada set to raise rates despite unexpected US job cuts; next central bank decisions and 2027 guidance.
+- **Pakistan Reko Diq attack** — Status: Acceleration; Baloch separatists killed at least five people and hostages at a major copper-gold mine; next mine closure or Barrick production guidance.
+- **South China Sea friction** — Status: Acceleration; China used water cannon against a Philippine vessel, renewing regional escalation risk; next diplomatic or maritime response.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Commercial tanker attack or Hormuz navigation warning in next 24-72 hours.
-- Iran-US dialogue follow-up or concrete de-escalation signal.
-- Asian refinery tenders or cargo allocations confirming Saudi OSP-cut demand signal.
-- TSMC or Arizona investment clarification and semiconductor supplier capex guidance.
-- December FOMC statement and 2027 rate path signaling.
+- Commercial tanker attack or Hormuz navigation warning/routing advisory in next 24-72 hours.
+- Barrick or Reko Diq production disruption or security response in next 24-72 hours.
+- Fed and Bank of Canada rate decisions and forward guidance for 2027.
+- Further China-Philippine maritime incidents or official statements.
+- Brent price action confirming or unwinding the Hormuz supply premium.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Does the Saudi OSP cut reflect genuine Asia oil demand slowdown or market-share competition?
-- Is the TSMC denial specific to Arizona or a broader reduction in US expansion plans?
-- Can the Hormuz military incident stay contained without disrupting commercial shipping?
+- Will the tanker fires force rerouting or war-risk insurance repricing at Hormuz?
+- Does the Reko Diq attack alter Barrick’s copper-gold output guidance?
+- Does soft US payroll data alter the Fed and Bank of Canada 2027 hike path or only timing?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- Saudi Arabia cut all official selling prices to Asia for January 2027, a physical oil demand signal ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027)).
-- US F-16 downed over Strait of Hormuz, pilot rescued, raising but not confirming energy supply risk ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3376944/us-f-16-goes-down-over-strait-hormuz-drone-boat-helps-rescue-pilot)).
-- At least `30` miners taken hostage at Reko Diq copper-gold project in Pakistan, supply risk for copper and gold ([Al Jazeera](https://www.aljazeera.com/video/newsfeed/2026/12/5/5-12-sv-baloch-separatists-take-miners-hostage-pakistan-riqo-diq)).
-- TSMC Arizona factory investment status: no increase, semiconductor capex sentiment ([Reuters](https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13)).
-- US defense budget proposal of `US$1.5 trillion` for China and technology competition ([SCMP](https://www.scmp.com/news/us/politics/article/3376957/trump-pushes-approval-us15-trillion-defence-budget-counter-china-other-nations)).
+- Five oil tankers caught fire in Strait of Hormuz, physical oil chokepoint trigger ([Al Jazeera](https://www.aljazeera.com/news/2026/12/5/five-oil-tankers-catch-fire-in-strait-of-hormuz-irgc-navy-says)).
+- Indian-flagged tanker attacked off UAE port, commercial shipping threat ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe)).
+- At least `5` killed in Pakistan Reko Diq copper-gold mine attack, copper and gold supply risk ([FT](https://www.ft.com/content/2d32b66d-ec05-412c-a666-484a6e927b98)).
+- US employers cut jobs unexpectedly in November, soft labor surprise ahead of Fed and Bank of Canada hikes ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/world-economy-latest-us-employers-cut-jobs-unexpectedly-in-november)).
+- Fed and Bank of Canada set to raise rates, supporting front-end yields and USD repricing ([BBG](https://www.bloomberg.com/news/articles/2026-12-05/fed-bank-of-canada-to-kick-off-year-end-round-of-rate-hikes)).
