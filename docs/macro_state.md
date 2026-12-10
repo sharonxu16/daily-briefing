@@ -1,26 +1,25 @@
 # Macro State — Last updated: 2026-12-10
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Fed hawkish tightening and White House independence fight** — Status: Confirmation/Acceleration; Fed hiked `25bp` to `4.00%-4.25%` and dot plot points to `4.625%` year-end 2027, reinforcing USD strength and pressure on Asia FX; next trigger US inflation data and any White House response.
-- **China credit stress and LGFV contagion risk** — Status: New; worst credit selloff in years raises doubts on local government willingness to rescue state-backed firms; next trigger PBoC backstop signal or LGFV default.
-- **US-China tech decoupling and chip curbs** — Status: Acceleration; ASML warning, US House China tech bill, and Nvidia/Megaspeed fallout broaden enforcement; next trigger House vote, Nvidia filing, or export-control action.
-- **Hormuz/Gulf energy strain** — Status: Fading; tanker attacks continue but oil anchored by robust supply; Iran fuel shutdown adds pressure without a physical supply cut; next trigger verified Hormuz transit disruption or tanker/LNG rate spike.
+- **Fed hawkish tightening and US rate path** — Status: Confirmation/Acceleration; risk assets are repricing into US CPI while haven flows cap yields; next trigger US CPI and UST front end.
+- **BOJ rate hike expectations and yen intervention risk** — Status: New; wholesale inflation and polling embed a December hike while yen hovers near 161; next trigger BOJ decision, Japan CPI, MOF.
+- **US-China tech decoupling and AI risk repricing** — Status: Acceleration; Nvidia 10-Q disclosed a Megaspeed subpoena and potential fines, with FCC signals broadening decoupling; next trigger Nvidia penalties and new export controls.
+- **China credit stress and property creditor claims** — Status: Confirmation; Evergrande unit Hengda recorded $180 billion creditor claims; next trigger PBoC or local government backstop.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- US CPI/PCE print relative to the `4.625%` 2027 dot; UST front-end reaction.
-- PBoC or local government credit support announcement, or further LGFV distress.
-- US House vote on China tech curbs; Nvidia delayed quarterly filing.
-- North Korea missile escalation or US/Seoul military response.
-- Iran fuel crisis or Gulf tanker attacks intensifying.
+- US CPI print versus the hawkish dot; UST front end and USD/JPY reaction.
+- BOJ December decision; MOF intervention if USD/JPY extends.
+- Nvidia Megaspeed subpoena outcome, fines, or new export-control action.
+- EU trade kill-switch implementation and China retaliation.
+- Hormuz tanker transit reliability and tanker rate spikes.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will stronger USD/JPY pressure trigger Japan MOF intervention after the FOMC?
+- Will BOJ hike in December while the yen remains near 161?
 - Does China credit stress force PBoC easing or a weaker CNY fixing?
-- Will US-China tech curbs hit semiconductor supply chains enough to derail Asia tech equities?
+- Will AI trade volatility broaden into Asia tech equities and foreign outflows?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- `4.00%-4.25%` US federal funds target after Fed hike; basis for global USD rates and HKD peg adjustments ([BBG](https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027), [SCMP](https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027)).
-- `4.625%` year-end 2027 FOMC median dot; implies another `50bp` of hikes, anchoring USD/JPY and UST front end ([BBG](https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart)).
-- `4.5%` HKMA base rate; confirms HKD follows Fed and lifts Hong Kong funding costs ([SCMP](https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year)).
-- `2.75%` Bank of Canada overnight rate; second straight hike but neutral guidance supports CAD without pushing aggressive tightening ([BBG](https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video)).
-- `13.75%` Brazil Selic; held steady, keeping carry high while fiscal uncertainty lingers ([BBG](https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger)).
+- `161` USD/JPY cited by Investing_Forex as the yen steadies near intervention zone.
+- `$180 billion` Evergrande Hengda creditor claims cited by Reuters as scale of China credit stress.
+- `0%` SNB policy rate cited by BBG as global central bank divergence.
+- `2%` BOJ terminal rate expected by Reuters poll as anchor for JGB and JPY path.

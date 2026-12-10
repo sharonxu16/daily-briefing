@@ -1,7 +1,7 @@
 ---
 tags:
   - Macro/Fed_Hawkish
-  - Macro/China_Credit_Stress
+  - Macro/BOJ_Hike
   - Macro/US_China_Tech_Decoupling
   - Asset/JPY
   - Trade/Long_USD
@@ -11,78 +11,74 @@ tags:
 
 # 🌊 Macro Flux
 
-<small>Dec 9 5PM to Dec 10 8AM HKT</small>
+<small>Dec 10 8AM to Dec 10 5PM HKT</small>
 
-<small>Good morning.</small>
+<small>Good afternoon.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The Federal Reserve raised its target range by `25bp` to `4.00%-4.25%` and its dot plot signaled another `50bp` of tightening in 2027, defying explicit White House demands for cuts and sending the yen to its weakest since July. Hong Kong followed with a `25bp` base-rate increase to `4.5%`, reinforcing the global dollar liquidity squeeze. China’s largest credit selloff in years adds a local financial-stability layer, while US-China tech curbs accelerate with ASML warnings, House legislation, and Nvidia fallout. Oil remains anchored by robust supply even as Middle East tanker attacks and Iran’s fuel shutdown keep energy risk premium in play. The cross-market thread is the Fed’s hawkish tightening colliding with China-specific credit and tech risk, keeping pressure on Asia FX and Chinese credit.
+> Afternoon trade showed the dollar firming and Treasury gains fading as the hawkish Fed path collided with an approaching US CPI release, with US equity futures pointing lower and gold retreating from a three-week peak. Asia equities were choppy, supported by AI gains but capped by renewed Nvidia-related risk after the overdue 10-Q disclosed a Megaspeed subpoena and a pay cut. Japan’s wholesale inflation accelerated and a private survey pointed to a December BOJ hike, keeping policy and intervention risk live even as the yen steadied near 161. China credit stress stayed visible through Evergrande unit Hengda’s $180 billion creditor claims, while the EU floated a trade kill-switch against Chinese imports. The cross-market thread is a hawkish dollar and AI/tech risk tightening conditions for Asia FX, credit, and semiconductor equities.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 Fed Defies Trump With Hawkish Hike; HK Follows, JPY Slides
+### 📌 Fed Hawkish Reaction Puts CPI in Focus as Dollar Firms, Stock Futures Slide
 
 **Fact**
-Federal Reserve officials voted unanimously to raise interest rates by a quarter percentage point and signaled more hikes are likely next year to combat persistent inflation, ignoring calls from President Donald Trump to lower borrowing costs ([BBG 1](https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027)). The Federal Open Market Committee voted to raise the benchmark federal funds rate to a range of `4%` to `4.25%` ([BBG 1](https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027)). The Fed’s dot plot shows the year-end 2027 median projection for the federal funds rate at `4.625%`, after policymakers raised their benchmark rate by `25` basis points ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart)). The US Federal Reserve on Wednesday hiked interest rates by a quarter of a percentage point and signalled more increases next year, as policymakers brushed off President Donald Trump’s demands for a rate cut and pressed on with efforts to contain inflation that Trump’s hand-picked central bank chief flatly decried as “too high” ([SCMP](https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027)). Trump aide Natalie Harp emailed Fed officials to demand a rate cut, an attempt set to reignite concerns that the US central bank’s independence is under threat from the White House ([FT](https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36)). Hong Kong’s monetary authority raised its base rate to `4.5%`, shortly after the US central bank raised its target range to `4%` to `4.25%` ([SCMP 2](https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year)). The yen reached its weakest level since July as the Fed hiked interest rates, and the dollar jumped against the yen after the hawkish rate hike ([BBG 3](https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates), [Reuters](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8)). The S&P 500 finished near flat after the Fed raised rates and flagged more hikes ([Reuters 2](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc)).
+Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test ([BBG](https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test)). US stocks set to fall as forecasts show more rate rises to come ([FT](https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3)). Futures point to Nasdaq 100 and S&P 500 opening lower following hawkish interest rate projections ([FT](https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3)). Dollar firms after Fed's hawkish hike; weak yen spurs trader caution ([Reuters](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ)). Gold falls from 3-week peak as Fed's hawkish outlook dents appeal ([Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR)). S&P 500 finishes near flat after Fed raises rates, flags more hikes ([Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc)). Global yields cling near multi-month lows as haven flows defy Fed hike ([Investing](https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Confirmation and Acceleration of FOMC hawkish repricing and White House pressure, with the dot plot translating into a concrete 2027 tightening path.
-> * **Transmission / Market Read**: Policy channel drives **long USD/JPY** and firmer short-end UST, while the HK base-rate hike lifts HKD funding costs.
-> * **Watchpoint / Confidence**: Next US inflation print validating the `4.625%` dot; further White House-Fed conflict would amplify USD and UST moves. Confidence: High.
+> * **Narrative change**: Confirmation of the hawkish Fed path, with intraday risk-asset pressure but haven demand still capping yields.
+> * **Transmission / Market Read**: Policy and liquidity channel favors **long USD**, **short gold**, and lower **US equity futures** into CPI.
+> * **Watchpoint / Confidence**: US CPI print is the next pivot; soft data can revive Treasuries and risk, hot data extends the dollar. Confidence: Medium.
 
-### 📌 China’s Biggest Credit Selloff in Years
+---
+
+### 📌 BOJ Hike Path Accelerates on Wholesale Inflation and Poll; Yen Intervention Risk Grows
 
 **Fact**
-China’s worst bout of credit stress in years has investors bracing for more spillover effects as doubts grow about the ability and willingness of local governments to rescue ailing state-backed firms ([BBG](https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears)).
+BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll ([Reuters](https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ)). Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes ([Reuters](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDBWdGp0bzZlWWNZaUlLckdvMkl5MENCR1RaT2ZJZlZZam9pV25LZzJwaFZtS1h3bDBhWm5Nb3g3R2x1U3diN2d3OWF0aHhNOU5ueTFmd3JhZmk2Ykx1VXVGQk9jSE9ia2hwaHFyeG5QVElHTnZ3X3RuNUFWdkVCdHB5YnB4eVNHUUNCVU9GYllaVXFtWVhhUXlqNjJEOU9UamZ5NFkzeFhrMHhhVzI4)). Asia FX: Yen steadies near 161 as dollar firms after Fed hike ([Investing](https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107)). Asia’s Rate-Hike Cycle Nears Peak on Receding Risk of Inflation From Oil, AI ([BBG](https://www.bloomberg.com/news/articles/2026-12-10/asia-s-rate-hike-cycle-nears-peak-on-receding-risk-of-inflation-from-oil-ai)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: New versus the prior disinflation focus; credit stress introduces financial-stability risk not present in Macro State.
-> * **Transmission / Market Read**: Risk-premium channel favors **wider China credit spreads** and pressure on state-linked issuers, with potential negative spillovers to **CNH** if outflows build.
-> * **Watchpoint / Confidence**: Local government or PBoC backstop announcement, LGFV restructuring, or further default in the next 72h. Confidence: Medium due single high-quality source.
+> * **Narrative change**: New for the Japan rate path because wholesale inflation and the poll now embed a December hike while the yen remains near 161.
+> * **Transmission / Market Read**: Policy channel supports **short JGB** and **long JPY volatility** into the BOJ meeting.
+> * **Watchpoint / Confidence**: BOJ December decision, Japan CPI, and any MOF intervention if the yen extends. Confidence: Medium.
 
-### 📌 US-China Tech Curbs Accelerate
+---
+
+### 📌 Nvidia 10-Q, Megaspeed Subpoena and China Chip Evasion Deepen AI Risk Repricing
 
 **Fact**
-ASML warned on a US bill that could curb its China sales ([Reuters](https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c)). The US House is to consider a bill with new China tech curbs amid the Nvidia scandal ([Reuters 2](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c)). Megaspeed denied links to a man accused of diverting Nvidia chips to China, and its boss said the man was “never authorised” to act on the company’s behalf ([BBC](https://www.bbc.co.uk/news/articles/c6jd7pvllve8o)). Nvidia cut Jensen Huang’s salary to `$1` and warned of potential fines after the alleged China spy scandal; Huang’s conduct has led to several investigations into Nvidia’s operations ([BBC 2](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go)).
+Nvidia discloses subpoena over Megaspeed in overdue filing ([FT](https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2)). Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal ([BBC](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go)). Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls ([WSJ](https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw)). Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips ([CNBC](https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html)). Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment ([BBG](https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment)). Jensen Huang was not too big to fail. Neither is the AI trade ([FT](https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31)). FCC chief says US to end tech-supply reliance on China and other nations within a decade ([SCMP](https://www.scmp.com/news/us/economy-trade-business/article/3377500/fcc-chief-says-us-end-tech-supply-reliance-china-and-other-nations-within-decade)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration of existing US-China tech decoupling, broadening from chips to export-control legislation and enforcement.
-> * **Transmission / Market Read**: Risk-premium and supply-chain channels favor **higher US-China tech risk premium** and volatility in **semiconductor supply chains**.
-> * **Watchpoint / Confidence**: US House vote on China tech curbs, Nvidia delayed filing, or new export-control executive action within 72h. Confidence: High due multiple primary sources.
+> * **Narrative change**: Acceleration because the overdue filing, subpoena and potential fines turn Nvidia overhang into active AI-risk repricing with broader policy reach.
+> * **Transmission / Market Read**: Risk-premium channel favors **short AI/semiconductor equities** and cautious **Asia tech FX**.
+> * **Watchpoint / Confidence**: Nvidia penalty details, Megaspeed subpoena outcome, or new export controls; recovery if no material fines. Confidence: Medium.
 
 ---
 
 ## 🌍 Global Radar
 
-### 🏦 Central Banks
-
-- **PBOC** — China may have surpassed Italy and France to become the world’s third-largest national holder of official gold reserves in November, World Gold Council data shows; the People’s Bank of China bought `640,000 ounces` of gold in November, equivalent to nearly `20 tonnes`, marking the `25th` consecutive month of purchases and bringing total gold reserves to about `2,455 tonnes` ([SCMP](https://www.scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder)).
-- **Bank of Canada** — raised the benchmark overnight rate to `2.75%` on Wednesday, saying it brings monetary policy to a more neutral level; Governor Tiff Macklem says “inflation is still too high and cost pressures are elevated”; this was the second consecutive rate hike ([BBG](https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video)).
-- **Banco Central do Brasil** — held borrowing costs steady as above-target inflation and uncertainty over President Luiz Inácio Lula da Silva’s fiscal policies stand in the way of interest rate cuts despite growing signs of economic weakness ([BBG](https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger)).
+### 📊 Economic Indicators
+- China Evergrande unit Hengda receives $180 billion creditor claims, document shows ([Reuters](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjlPeVR0NkVyOF85YVVEaWJhSWEzSHpPRUtISGVJX3JycW5uRkRVOEdJeGZCOUdwRC1weVEtWnF4VWs5SkpPamxzSFhHbndtVGd5Q2VFbzh1T2YyX3dqdDA0OXpIbmdMcTZxQnh0eWxMbWk2MnZDSWNtbExGVmFVbUJMQzRCeEw5TVhEQUltMlBtOXo0WmlraTVXbHh4cnBtcmNBc1FETy1hMjl6bEZ0a0R1UjFpbVNGWTJic1ppek5lUkRGZHJ1VA)).
+- Asian equities see third month of foreign outflows as investors reassess AI bets ([Reuters](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNnltYmJtQ2lHNDlGLVJ5RVRUTWNpQ2RHbF8ycXZHZk13cDNHN3BtQ0RUMXlvZE9JZGNRTE0wWkdRNGoydkxSU0EwazNfZWdlbFlKaWwxV2tUb09ETFBlT1lkaHBteGFhY1FJbXBSLWJKODdLazN3QXRBaGhreGwwNjhjcGl3S0d5bXZKc054ckMwVlhqNkN2LXpGd2puSUtybFdBSVpSU2FmaGhBeWZ4dmwyVjJvTEFaMWJmSnlkbw)).
 
 ### 🌐 Geopolitics & Policy
-
-- **North Korea fired multiple short-range ballistic missiles towards the sea on Wednesday**, Seoul’s military said, days after the nuclear-armed country’s leader wrapped up his first full-fledged state visit to China ([SCMP](https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says)).
-- Iran imposes public-sector shutdown amid gas shortages as the US ramps up economic pressure ([CNN](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28)) ; Iran declared a one-day government shutdown on Wednesday to conserve fuel as the Middle East war strains energy supplies, with US officials claiming Tehran had been brought “to the brink” by American economic pressure ([SCMP 2](https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies)).
-- European trade commissioner Maroš Šefčovič says the 27-country bloc is “preparing and equipping ourselves” for prolonged trade conflict with China ([FT](https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5)).
+- Trump said the Democrats are demanding that we bring home the troops, but we can't do that because Iran can never have a Nuclear Weapon ([CNBC](https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html)).
+- Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows ([Al Jazeera](https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows)).
 
 ### 🛢️ Commodities
-
-- Oil steadied in thin trading as the outlook for robust supply outweighed escalating attacks on tankers in the Middle East ([BBG](https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10)).
-- Gold holds gain as traders assess Fed signals on rate hikes ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes)).
+- **More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz** ([BBG](https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz)).
+- Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions ([WSJ](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWtzUWdMdG11aF92SGNjT0FTUlVjQWlNTXlHV1J1VlFlaUU5NERkbjdESkI2Y1o5MUd3cm04WGMwQ1lFaGEzR2F0NkF0NmtMQThVcnd2RVdLeGlYVHI4STRhS1hkemQ4VkZFeVM2OGdiWTdMSnJwbXJ3VWl0VlROWDc5M1pzR3p1eGVkcWV5Q1JfVnlfMnVfX3pjRTBxT3R3N1RXOTd1Q210V3hsTmRZVFdNeXFBckRLVEV2bXB5bmR2c2F1SUxSUXdn)).
+- Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop ([BBG](https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop)).
 
 ### 📈 Equities
-
-- Asia stocks sentiment upbeat after Fed hikes rates, analysts say ([BBG](https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say)).
-- Japan defense stocks set for 2027 comeback on Takaichi spending, offering fresh boost to orders and earnings for the country’s biggest weapons makers ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending)).
-- Hong Kong passes “game-changing” tax cuts for asset managers; exemptions will make the city’s levy for fund managers one of the lowest globally ([FT](https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9)).
-- Tech stocks wiped out post-Fed slump ahead of key inflation data ([BBG 3](https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings)).
+- Investors brace for growth risks as Fed signals more rate hikes ([Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEVkVGg5TEtUNFlQVjRXd0YzcVJzM0NEdzNDVEhqNFNTVVBJaENMVnBodHVyeWEzUENLeWtiZ3pRekhzTnVLbUZNMC0yaHdFY3dGbm9PUnBHd1BMdzA3VXNDWXNVZ05lN2NpQkJnZGtiU2ZhbHBhZlMxSnRVMGpFbmVHRW1pYlVLd0hBRnhOdzl1ZDB6X1JGNUlBQXAyeWx6Nk1z)).
 
 ---
 
@@ -95,40 +91,49 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Fed Raises Interest Rates, Signals More Hikes on the Way](https://www.bloomberg.com/news/articles/2026-12-09/fed-raises-rates-projects-two-additional-hikes-in-2027)
-  - [Charting the Fed's New Dot Plot After Interest Rate Hike](https://www.bloomberg.com/news/articles/2026-12-09/the-fed-s-new-dot-plot-after-its-december-meeting-chart)
-  - [Yen Reaches Weakest Level Since July as Fed Hikes Interest Rates](https://www.bloomberg.com/news/articles/2026-12-09/yen-reaches-weakest-level-since-july-as-fed-hikes-interest-rates)
-  - [China’s Biggest Credit Selloff in Years Sparks Contagion Fears](https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears)
-  - [Latest Oil Market News and Analysis for Dec. 10](https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10)
-  - [Golds Holds Gain as Traders Assess Fed Signals on Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-09/golds-holds-gain-as-traders-assess-fed-signals-on-rate-hikes)
-  - [Asia Stocks Sentiment Upbeat After Fed Hikes Rates, Analysts Say](https://www.bloomberg.com/news/articles/2026-12-09/asia-stocks-sentiment-upbeat-after-fed-hikes-rates-analysts-say)
-  - [Japan Defense Stocks Set for 2027 Comeback on Takaichi Spending](https://www.bloomberg.com/news/articles/2026-12-09/japan-defense-stocks-set-for-2027-comeback-on-takaichi-spending)
-  - [Tech Stocks Wipe Out Post-Fed Slump Ahead of Key Inflation Data](https://www.bloomberg.com/news/articles/2026-12-09/us-stock-futures-fall-ahead-of-fed-meeting-broadcom-earnings)
-  - [Bank of Canada Raises Rates For Second Straight Meeting](https://www.bloomberg.com/news/videos/2026-12-09/bank-of-canada-raises-rates-to-fight-inflation-video)
-  - [Brazil Keeps Selic at 13.75% as Inflation, Lula Fiscal Fears Linger](https://www.bloomberg.com/news/articles/2026-12-09/brazil-keeps-selic-at-13-75-as-inflation-lula-fiscal-fears-linger)
+  - [Treasury Rally Fizzles as Fed’s Inflation Fight Faces CPI Test](https://www.bloomberg.com/news/articles/2026-12-10/treasury-rally-fizzles-as-fed-s-inflation-fight-faces-cpi-test)
+  - [Asia’s Rate-Hike Cycle Nears Peak on Receding Risk of Inflation From Oil, AI](https://www.bloomberg.com/news/articles/2026-12-10/asia-s-rate-hike-cycle-nears-peak-on-receding-risk-of-inflation-from-oil-ai)
+  - [Nasdaq 100 Futures Slide as Nscale’s Cash Crunch Hits Sentiment](https://www.bloomberg.com/news/articles/2026-12-10/nasdaq-100-futures-fall-as-nscale-s-cash-crunch-hits-sentiment)
+  - [SNB Keeps Rate at Zero While Stepping Up Inflation Vigilance](https://www.bloomberg.com/news/articles/2026-12-10/snb-keeps-rate-at-zero-while-stepping-up-vigilance-on-inflation)
+  - [More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz](https://www.bloomberg.com/news/articles/2026-12-10/more-oil-tankers-appear-reluctant-to-pick-up-cargoes-near-hormuz)
+  - [Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop](https://www.bloomberg.com/news/articles/2026-12-10/analysts-raise-rupee-forecasts-after-rally-fueled-by-oil-drop)
 
 - **Reuters**
-  - [ASML warns on US bill that could curb its China sales](https://news.google.com/rss/articles/CBMinwFBVV95cUxOS1B4bXY1ZU5BWldaNzIwczUxSFdMMmxGMHpVckg0Z2tpQkRQWHpVNWtVNTdmUzRlZW1oY1VqTHVQV1EzSUFmT0liZGpRZV95ZGRzUHFzcnlGdDViZkF3MzdYS05Pc09tcmVnNHoxaFRZNzVQZWZjYmM4QUdDRmZaUGdvZXpHTktOQTVoR3ZWSTZnZEVoTDdFd0dTb0NZc3c)
-  - [US House to consider bill with new China tech curbs amid Nvidia scandal](https://news.google.com/rss/articles/CBMirgFBVV95cUxNdTlmVWN6MFZYQnpsb2pfSGlnd3phbi1wWXdRa3laYmYzV0dCZVg1dEZvdHZwMG1kMUtWZ05jMjhJa2dhVzJxS2xMalJ5SUFkZUVCcHNKNjBUZlhfeGk4cUU2LUl5Rl9OV214d2RncDBXSDAwdDE4OE5Kc2haN0Iya3d0RkVhU3VIQzA5N08yeGZXM2p3VWJsM3JyOHVCN1V1ZUJUZGZUSENKekZ1N3c)
-  - [US dollar jumps against yen after Fed delivers hawkish rate hike](https://news.google.com/rss/articles/CBMitwFBVV95cUxOdDlwSVd3aVRlamIwZjlnU3ZZcktfRFR6UmZoeVdnbjVlSDN0Wndxd2tjYnpvYmUzX3NieUtPeGN1VGNVNnU3bzIxVFl2WU9leGhkYTl0VWNnaDlseS1RYzJNV2swNnVRR1BUVWFXWG4tMWxMNUZ1LWpsLU56Q0xTbVBKcFgxcTMxZG9WZm1LNG1rTkhSbmQ5Wjl1NjkwWF9lNDRJRzJ6NFBPdTlsanNVMmJGZWYyRG8)
+  - [BOJ to raise rates in December and twice more to reach 2% next year - Reuters poll](https://news.google.com/rss/articles/CBMimwFBVV95cUxQLXpVQkdtVmk4ZWpfU2l4c0dsTE52bG9vb3l3U3JTQzVMdW5BS1BnRnJrYWtrbmkzeEUydW1nRlJ5YkFhWUdoUWFLSDlwTUNjNVlQTlZsLWRpblRJaDM0MGFsYjNjdFp3SHRoX2w4aWswM3Q1UU9YYkJwSGpzQzNtaVRRLWRpeXU5dk9fQVJZVF9WcW5IaDhJcnFvUQ)
+  - [Japan wholesale inflation accelerates, bolstering case for BOJ rate hikes](https://news.google.com/rss/articles/CBMirwFBVV95cUxNbDBWdGp0bzZlWWNZaUlLckdvMkl5MENCR1RaT2ZJZlZZam9pV25LZzJwaFZtS1h3bDBhWm5Nb3g3R2x1U3diN2d3OWF0aHhNOU5ueTFmd3JhZmk2Ykx1VXVGQk9jSE9ia2hwaHFyeG5QVElHTnZ3X3RuNUFWdkVCdHB5YnB4eVNHUUNCVU9GYllaVXFtWVhhUXlqNjJEOU9UamZ5NFkzeFhrMHhhVzI4)
+  - [Dollar firms after Fed's hawkish hike; weak yen spurs trader caution](https://news.google.com/rss/articles/CBMitgFBVV95cUxOQWZUWG5JUUlHRGpfSlE2LVhiQUpncWR0NGswVG5Ka1NlNE9BSGxhQWRSTHRfX2pqeW1Sc1VOdEUyNzZ1QWN2Y3dKU202ZGtQNEpZb3VaMlJSN1VudmdaRTRTazFQYldHYzY4dEJoaFdtRFlOV1RiLV9mWFRlWldDdzhyUEE0VFp2ZHdpSE1HM0xpMjFXZVdFdVp6UjdUcVVmdDI1TE0zVGtrYWJIUTRNTVZINUdVQQ)
+  - [Gold falls from 3-week peak as Fed's hawkish outlook dents appeal](https://news.google.com/rss/articles/CBMiowFBVV95cUxORldfMC1ycDBqODdPN3NQRTZYLVJnenY5YmxJcm1sUTN2aU50blFYUWxpSWRQUldWT0ZEWEJpMEI2eDBRSGxuc3k5NEx4TTFVTVZyNjhURHlaNmxZUjZxdnBUc3ppQ2tGTkpWWVVqNjFia2I4S0dmLWFBS3ZTM0V6QWtpcG92V29QV2lLTFhFZUtYWlJObWRJdXlNN3JCQTBuRmNR)
   - [S&P 500 finishes near flat after Fed raises rates, flags more hikes](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc)
-  - [EU to target magnets, inverters as first step to cut reliance on China](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRzZKem9tU19xdDEzSW03QWZQTWZhUG8xR09Xa0RPazlldHFCNWdfUmwwZ2M2dUdPWElWeXRteHE4bGN5RnJiWGYwM1lMNG9fSGxrV000RDdhVXBQOXBCelNhYnNqb0ZzQS12ZWJKWEZaTU9hQk5iODRxbzQ2NGRmZm9FUWViLS1JRzlPSnMteW41cllSQllxRU04aVZHaFhsX25UY2ZPN0loV2U1ZWNGbGRaNC1HSzdyTktjU2QwNm5EUQ)
+  - [China Evergrande unit Hengda receives $180 billion creditor claims, document shows](https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVjlPeVR0NkVyOF85YVVEaWJhSWEzSHpPRUtISGVJX3JycW5uRkRVOEdJeGZCOUdwRC1weVEtWnF4VWs5SkpPamxzSFhHbndtVGd5Q2VFbzh1T2YyX3dqdDA0OXpIbmdMcTZxQnh0eWxMbWk2MnZDSWNtbExGVmFVbUJMQzRCeEw5TVhEQUltMlBtOXo0WmlraTVXbHh4cnBtcmNBc1FETy1hMjl6bEZ0a0R1UjFpbVNGWTJic1ppek5lUkRGZHJ1VA)
+  - [Asian equities see third month of foreign outflows as investors reassess AI bets](https://news.google.com/rss/articles/CBMivwFBVV95cUxQNnltYmJtQ2lHNDlGLVJ5RVRUTWNpQ2RHbF8ycXZHZk13cDNHN3BtQ0RUMXlvZE9JZGNRTE0wWkdRNGoydkxSU0EwazNfZWdlbFlKaWwxV2tUb09ETFBlT1lkaHBteGFhY1FJbXBSLWJKODdLazN3QXRBaGhreGwwNjhjcGl3S0d5bXZKc054ckMwVlhqNkN2LXpGd2puSUtybFdBSVpSU2FmaGhBeWZ4dmwyVjJvTEFaMWJmSnlkbw)
+  - [Investors brace for growth risks as Fed signals more rate hikes](https://news.google.com/rss/articles/CBMiowFBVV95cUxPeEVkVGg5TEtUNFlQVjRXd0YzcVJzM0NEdzNDVEhqNFNTVVBJaENMVnBodHVyeWEzUENLeWtiZ3pRekhzTnVLbUZNMC0yaHdFY3dGbm9PUnBHd1BMdzA3VXNDWXNVZ05lN2NpQkJnZGtiU2ZhbHBhZlMxSnRVMGpFbmVHRW1pYlVLd0hBRnhOdzl1ZDB6X1JGNUlBQXAyeWx6Nk1z)
+
+- **WSJ**
+  - [Chinese Tech Is Trying to Access Nvidia Chips in America to Skirt Export Controls](https://news.google.com/rss/articles/CBMitgFBVV95cUxQeHFRd0dpazhWbFViNHkyTlBtUFh4ZXp2UTJvMTltNG8wNTdhRU5Gd1BHcDVrSXFfd1FNS2hYMjQ4SWh4c3ctYTNOcmN4UU9PTDhpSnphQ3V4NXBvdjNSVlduLVYwaVdnbkg0NDlKeHE5TElBaVUtVkhjcGF5MjNYTGVFX1d5RTV3ZkxvQ0ZqZ0hSbWQxSm1tRUtQVmVTUlFCRE5lUWJXbm9IVnBkNWc4UENnS19pZw)
+  - [Asian Stock Markets Rise Post-Fed as AI Gains](https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTRmOTVuWHR3VUZ5ZFBhU1F5MWFZb1VtVmNmM3NZT0VMWkZTbGk5SVlKMUc5NlpOMFlid2syRHhteHRPTVVOYzg4c2JyVUlBODltVXFpalcxbm9JTU1pQ1EyVjl4MXlLVTR2NDMyRlZJYk1sZTBFR2Z2cmNFRUFKbE90QUJaSXhNcDIteUJXcmU2S1U)
+  - [Oil Falls as Market Assesses Supply Outlook Against Geopolitical Tensions](https://news.google.com/rss/articles/CBMiygFBVV95cUxNOWtzUWdMdG11aF92SGNjT0FTUlVjQWlNTXlHV1J1VlFlaUU5NERkbjdESkI2Y1o5MUd3cm04WGMwQ1lFaGEzR2F0NkF0NmtMQThVcnd2RVdLeGlYVHI4STRhS1hkemQ4VkZFeVM2OGdiWTdMSnJwbXJ3VWl0VlROWDc5M1pzR3p1eGVkcWV5Q1JfVnlfMnVfX3pjRTBxT3R3N1RXOTd1Q210V3hsTmRZVFdNeXFBckRLVEV2bXB5bmR2c2F1SUxSUXdn)
 
 - **FT**
-  - [Trump aide Natalie Harp emailed Fed officials to demand rate cut](https://www.ft.com/content/b7038898-3d17-49fd-a619-8093cab65a36)
-  - [EU tools up for prolonged trade conflict with China](https://www.ft.com/content/4bf4a322-cf56-4454-bdbf-5ec3df25e8e5)
-  - [Hong Kong passes ‘game-changing’ tax cuts for asset managers](https://www.ft.com/content/dc396c66-984d-45df-a325-ece36195aad9)
+  - [US stocks set to fall as forecasts show more rate rises to come](https://www.ft.com/content/aa6cae06-63a0-41bf-80c7-0b677ab731a3)
+  - [FirstFT: Nvidia discloses subpoena over Megaspeed in overdue filing](https://www.ft.com/content/2f40b525-18aa-4d88-ac1d-256db114e4f2)
+  - [Jensen Huang was not too big to fail. Neither is the AI trade](https://www.ft.com/content/34a873a7-078e-4348-a54e-07b0ddb9ee31)
+
+- **CNBC**
+  - [Former Supermicro sales director sues, alleging he was fired after flagging a China deal involving Nvidia chips](https://www.cnbc.com/2026/12/10/supermicro-china-nvidia-chip-lawsuit.html)
+  - [U.S. cannot bring troops back home as Iran must not have a nuclear weapon, Trump says](https://www.cnbc.com/2026/12/10/us-iran-war-trump-hormuz.html)
+  - [Hedge funds are on a losing streak amid AI volatility. Will investors keep backing them?](https://www.cnbc.com/2026/12/10/hedge-funds-ai-volatility-returns.html)
 
 - **SCMP**
-  - [US Federal Reserve raises rates by quarter percentage point, sees multiple hikes in 2027](https://www.scmp.com/news/world/united-states-canada/article/3377490/us-federal-reserve-raises-rates-quarter-percentage-point-sees-multiple-hikes-2027)
-  - [Hong Kong follows US Federal Reserve with second base rate increase this year](https://www.scmp.com/business/banking-finance/article/3377497/hong-kong-follows-us-federal-reserve-second-base-rate-increase-year)
-  - [Has China’s 25-month gold-buying streak made it the world’s No 3 holder?](https://www.scmp.com/economy/global-economy/article/3377431/has-chinas-25-month-gold-buying-streak-made-it-worlds-no-3-holder)
-  - [North Korea fires multiple ballistic missiles towards East Sea, Seoul says](https://www.scmp.com/news/asia/east-asia/article/3377444/north-korea-fires-multiple-ballistic-missiles-towards-east-sea-seoul-says)
-  - [Iran shuts government to conserve fuel as war strains energy supplies](https://www.scmp.com/news/world/middle-east/article/3377465/iran-shuts-government-conserve-fuel-war-strains-energy-supplies)
+  - [EU readies trade kill-switch as China imports swamp market](https://www.scmp.com/plus/news/china/diplomacy/article/3377592/eu-readies-trade-kill-switch-china-imports-swamp-market)
+  - [FCC chief says US to end tech-supply reliance on China and other nations within a decade](https://www.scmp.com/news/us/economy-trade-business/article/3377500/fcc-chief-says-us-end-tech-supply-reliance-china-and-other-nations-within-decade)
 
 - **BBC**
-  - [Megaspeed denies links to man accused of diverting Nvidia chips to China](https://www.bbc.co.uk/news/articles/c6jd7pvllve8o)
-  - [Nvidia cuts Jensen Huang's salary to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go)
+  - [Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal](https://www.bbc.co.uk/news/articles/cw62pd2vdv0go)
 
-- **CNN**
-  - [Iran imposes public-sector shutdown amid gas shortages as US ramps up economic pressure](https://news.google.com/rss/articles/CBMif0FVX3lxTE5ObHF4eWxDcUJuOGc4WGdwNUdRTE9aWS1xQko4OUNyd0xDM0JJM2dfT0VnVUZqRkFZZXR0bXFtekR6aHBLTS1POWQ3eFdOUExFYVdwb2N1cEk4amprTHV5MDA1Qk1XWGsycU96RERTREdkNDU3QnF5TVlPeEFXc28)
+- **Investing**
+  - [Asia FX: Yen steadies near 161 as dollar firms after Fed hike](https://www.investing.com/news/forex-news/asia-fx-yen-hovers-near-intervention-zone-as-dollar-firms-after-fed-hike-5078107)
+  - [Global yields cling near multi-month lows as haven flows defy Fed hike](https://www.investing.com/news/forex-news/global-yields-cling-near-multimonth-lows-as-haven-flows-defy-fed-hike-5078455)
+
+- **Al Jazeera**
+  - [North Korea spends second day launching ballistic missiles](https://www.aljazeera.com/news/2026/12/10/north-korea-spends-second-day-launching-ballistic-missiles)
+  - [Air strikes intensify on Sanaa as Saudi Arabia, Houthis trade harsher blows](https://www.aljazeera.com/news/2026/12/10/air-strikes-intensify-on-sanaa-as-saudi-arabia-houthis-trade-harsher-blows)
