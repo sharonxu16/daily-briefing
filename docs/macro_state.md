@@ -1,25 +1,25 @@
 # Macro State — Last updated: 2026-12-11
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Fed hawkish tightening and US rate path** — Status: Confirmation/Acceleration; Fed hike and `3.7%` US CPI sustain further tightening bets, keeping pressure on equities and gold; next trigger Fed speakers/PPI/retail sales.
-- **AI risk repricing and Nvidia fallout** — Status: Acceleration; Huang pay cut, Nscale pause, and stuck chip export bills broaden the tech de-rating; next trigger US defense bill/export controls, Nvidia fines.
-- **China CEWC pro-growth and trade truce** — Status: New; CEWC prioritizes domestic demand, employment, and AI governance while trade truce extension reduces G20 tail risk; next trigger Trump-Xi G20 and policy implementation.
-- **BOJ December/March hikes and yen intervention risk** — Status: Confirmation/Acceleration; BOJ watchers expect both, Goldman sees repeat intervention risk; next trigger BOJ decision and USD/JPY stability.
+- **Fed hawkish tightening and US rate path** — Status: Confirmation/Acceleration; dollar set for longest weekly run since Trump 2024 election win and Asian FX weakening; next trigger Fed speakers/PPI/retail sales.
+- **AI risk repricing and Nvidia safeguards** — Status: Acceleration; Nvidia sales-model overhaul and Taiwan/Korea/Hong Kong tech rout broaden de-rating; next trigger US chip-control legislation and Nvidia implementation details.
+- **BOJ tightening and yen intervention risk** — Status: Acceleration; yen past 161, officials warn, BOJ wage survey supports further hikes; next trigger BOJ December decision and MOF/FSA action.
+- **Middle East de-escalation and oil risk premium** — Status: Reversal; US House vote to curb Iran war and Netanyahu ouster lower commodity war premium; next trigger Iran response and new Israeli leader talks.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- Fed speakers or soft inflation/activity data affirming or pushing back on further hikes.
-- BOJ December decision; MOF intervention if USD/JPY extends.
-- Nvidia fines, chip export control legislation, and Nscale project resumption.
-- Trump-Xi G20 trade truce formalization.
-- Israel coalition stability and Middle East tanker attacks.
+- BOJ December decision; MOF/FSA intervention if USD/JPY stays above 161.
+- Nvidia chip-control legislation and Taiwan/Korea tech index stability.
+- Iran response to US House vote and Israel new leader formal diplomacy.
+- Trump-Xi Miami G20 meeting and trade truce implementation.
+- China onshore bond rally sustainability after CEWC policy easing.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
 - Will the Fed continue hiking into an AI-led tech rout without acknowledging financial conditions?
-- Will CEWC easing pressure CNH or generate enough domestic demand to stabilize growth?
-- Will BOJ hikes and intervention support the yen and reduce broader Asia FX stress?
+- Will BOJ hike in December and can intervention stabilize yen amid broad dollar strength?
+- Will Middle East de-escalation hold and redirect risk premium lower for oil?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- `3.7%` US CPI y/y cited by [FT](https://www.ft.com/content/4e3aaec2-9a2c-4f4a-b178-18f5a59efe8d) as sticky inflation above the Fed target.
-- `$3722.20` Comex gold settle cited by [WSJ](https://news.google.com/rss/articles/CBMingFBVV95cUxQNWFwZVI0dUhaUUU2QS1yZDlhY3J2SllMUkZ5Y3o5T3JqdDVnSS1JcXZHT2MwOC1IaXp3aG5pbmg4RkZybFlJVlpwMTBScnNSaGZNNThMdW1WR2pDUzl6RWZlVEs1czR5NUZMbnRmRTc3TVhGUVAzS1plREU5MHQ2X0FWSHBiNG1rYndsMlhFdkdEZVZMbHFMZC1fbnkyQQ) as lower for longer real-rate pressure.
-- `$182.6 billion` US November budget deficit cited by [BBG](https://www.bloomberg.com/news/articles/2026-12-10/us-federal-budget-deficit-widened-to-183-billion-in-november) as fiscal risk.
-- `$250 billion` DeepSeek Shanghai IPO target cited by [SCMP](https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo) as AI capital-flow signal.
+- USD/JPY above `161` prompted Japan official warnings, cited by [BBG](https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected).
+- US fiscal 2027 first two months deficit `$587 billion`, cited by [Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg) as fiscal risk.
+- Iron ore at three-week low on weak China steel demand, cited by [BBG](https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand) as demand signal.
+- Hang Seng Index heading for two-week low, cited by [SCMP](https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters) as Asia risk-off signal.
