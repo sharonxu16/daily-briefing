@@ -1,74 +1,79 @@
 ---
 tags:
-  - Macro/Fed_Hiking
-  - Macro/AI_Repricing
-  - Macro/MiddleEast_Deescalation
+  - Macro/Iran_War_Deescalation
+  - Macro/Fed_Hawkish
+  - Asset/Brent
   - Asset/USD
-  - Trade/Long_USD_JPY
+  - Trade/Long_USD
 ---
 
 <div align="center">
 
 # 🌊 Macro Flux
 
-<small>Dec 11 8AM to Dec 11 5PM HKT</small>
+<small>Dec 11 5PM to Dec 12 8AM HKT</small>
 
-<small>Good afternoon.</small>
+<small>Good morning.</small>
 
 </div>
 
 ---
 
 > [!abstract] Overview
-> The afternoon session extended the overnight de-rating: Taiwan and Korea led a tech rout, Hong Kong equities headed toward two-week lows, and the dollar set up its longest weekly run since the 2024 US election as the Fed’s hawkish hike and sticky inflation kept short rates firm. Japan was the FX flashpoint, with the yen sliding past 161 and top officials warning against speculative moves, though intervention is seen as less effective against broad dollar strength. Oil gave back geopolitical premium after the US House moved to curb the Iran war and Israel’s Netanyahu was ousted, with the new leader opening potential Gaza and Iran diplomacy. China’s bond rally is set to extend after the Central Economic Work Conference, while iron ore slumped to a three-week low on weak steel demand. The cross-market thread is tighter US liquidity plus AI financing worries forcing de-risking, while China’s easing pivot supports local bonds but does not offset global risk-asset pressure.
+> The dominant macro move is the crude shock: Brent slid as much as `7.1%` to its lowest since August after a House resolution to restrict US military involvement in Iran and Israel's leadership change raised de-escalation expectations. That slashes the oil risk premium and lowers near-term inflation pressure, while global rates are repricing hawkish as Fed officials warn more hikes may be needed, the BoE call flips to `4.25%` on December 17, and the BOJ is seen retaining room for further hikes beyond December. Equities are stabilizing after Thursday's AI-led selloff, but this is a pause rather than a trend reversal, with AI-related credit stress still building. The cross-market thread is a hawkish dollar-rates regime colliding with a collapsing energy risk premium: it supports dollar strength and disinflation trades, but keeps risk assets range-bound and leaves Asia FX vulnerable.
 
 ---
 
 ## 🔬 Narrative Watch
 
-### 📌 AI financing jitters deepen; Nvidia announces new chip safeguards; Taiwan and Korea lead Asia tech rout
+### 📌 Iran de-escalation and oil crash
 
 **Fact**
-Nvidia plans to overhaul how it supplies AI systems to overseas markets, retaining ownership and monitoring where its chips are used, chief executive Jensen Huang has said ([BBC](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)). Nvidia’s Huang announces new safeguards to prevent chip transfers to China ([Al Jazeera](https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china)). Taiwan, Korea stocks lead tech rout in Asia as AI jitters deepen ([BBG](https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen)). Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters; Hang Seng Index heads for two-week low, weighed down by US rate hike expectations and data centre delays ([SCMP](https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters)). Stocks slide on AI financing worries; bonds and dollar gain ([Reuters](https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ)).
+Oil prices have fallen sharply to their lowest levels since August on hopes of a resolution to the Iran war, which has disrupted global energy supplies ([BBC](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o)). Brent crude falls as much as `7.1%` following ousting of Benjamin Netanyahu as Israeli PM and House resolution to restrict US military involvement ([FT](https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018)). Oil prices fell sharply on Friday as political developments in the U.S. and Israel raised hopes of a de-escalation in the Iran conflict ([CNBC 1](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)). The White House has opposed the resolution, claiming `immediate, material risks to U.S. forces and missions` ([CNBC 2](https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html)). Israel’s new Prime Minister Gadi Eisenkot got to work on Friday with calls to ease divisions and repair strained relations with the world ([SCMP](https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because Nvidia formalized chip-sale oversight and Taiwan, Korea, Hong Kong equities extended the de-rating.
-> * **Transmission / Market Read**: Risk-premium and capital-flow channel favors **long USD/Asia FX** and **short Taiwan/Korea tech equities** while AI capex uncertainty persists.
-> * **Watchpoint / Confidence**: Watch US chip-control legislation and Nvidia implementation details over next 48 hours; Confidence: High due cross-source confirmation.
+> * **Narrative change**: Acceleration of the Middle East de-escalation reversal: political shifts now directly crash crude, not merely lower the war premium.
+> * **Transmission / Market Read**: Inflation and risk-premium channels favor **short Brent**, **long airlines**, and **long duration** on lower energy inflation.
+> * **Watchpoint / Confidence**: Iran's response and new Israeli PM's first diplomatic moves; escalation quickly reverses the oil move. Confidence: High.
 
-### 📌 Dollar eyes longest weekly run since Trump 2024; yen past 161 triggers official warnings and BOJ wage data supports hikes
+### 📌 AI re-rating reaches credit, equities pause
 
 **Fact**
-Dollar Set for Longest Weekly Run Since Trump 2024 Election Win ([BBG 1](https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win)). Japan’s Top Officials Warn Speculators After Yen Slips Past 161 ([BBG 2](https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected)). BOJ Releases Wage Survey Results That Support Further Rate Hikes ([BBG 3](https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes)). Yen Intervention Seen as Less Effective Amid Dollar Strength ([BBG 4](https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength)). Asian currencies weaken as U.S. CPI data firms rate-hike bets ([WSJ](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT)). Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low ([Investing](https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985)).
+Stock market sell-off extends globally as AI fears mount ([CNN 1](https://news.google.com/rss/articles/CBMidEFVX3lxTE50QjY4eGR3amxNMFVnSzMwZ1F3QU9udGNJcXI5RFJycGd0RHhWbDNEeFN2WnJzTWRFWGNtdzVKVjdQYU81b0R6alNNZjdGOHZhUV9PUlFCWnVtemxMVmE0aTlsZ01xUDBjR29OeUhCaFZmRGRJ)). The market is starting to separate the AI winners from the losers ([CNN 2](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR)). Despite AI worries, the real damage to markets now is coming from a more prosaic source — the Fed ([FT 1](https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d)). Wall Street indices gain as fall in oil price helps to halt tech-led decline ([FT 2](https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf)). About `$107 billion` in middle-market private credit loans comes due in 2027, nearly four times the 2026 total, as weaker borrowers face tougher lending terms ([CNBC](https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html)). AI debt binge is starting to rattle credit markets ([Reuters](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Acceleration because yen passed 161 and Japanese officials responded while BOJ wage data supported further hikes.
-> * **Transmission / Market Read**: Rate-differential and policy channel favors **long USD/JPY** and **short JPY crosses** until official action; BOJ data limits sustained bearishness.
-> * **Watchpoint / Confidence**: BOJ December decision and MOF/FSA intervention if USD/JPY stays above 161; Confidence: High due multiple official sources.
+> * **Narrative change**: Acceleration in AI credit-risk channel even as equity price action stabilizes, so this is not a clean reversal.
+> * **Transmission / Market Read**: Risk-premium and capital-flow channels favor **short AI-heavy credit**, **underweight Taiwan/Korea chip beta**, and **defensive over momentum**.
+> * **Watchpoint / Confidence**: Nvidia implementation details and US chip-control legislation; widening credit spreads or additional financing failures confirm. Confidence: Medium.
 
-### 📌 Oil drops as US House votes to curb Iran war and Netanyahu ousted; new Israeli leader opens diplomacy
+### 📌 Global central banks turn hawkish into next week's meetings
 
 **Fact**
-Oil falls after US House vote to curb Iran war, Netanyahu ouster ([Reuters 1](https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l0S2Vsc1hiZ0xvaHA)). Israel's new leader offers Trump openings on Gaza, Iran diplomacy ([Reuters 2](https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg)). Oil declines; robust supply expectations likely offset Mideast conflict ([WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZfa1ItOFRsM1A5a0Vfbkw2cjQ4Q2RIYkc4M2J0REFwR3VvOEhNdWVqSHNtalVVcWVodjh3ZVlPUWNmY18wR3JZdXppV3EweVhlQWVySGNUZ3NzRkxLNDhfQ3MtOTA3dVp1SV9zRnJnNDY1VlY0M1p6elFRYTNGZmUyTlkxV2pzNzB5c09oeFdkdjlmeFVpcnloMmI2WFg5NUY4TjZHMENjRExMR1l6a0pQc2tXcmpRc3J3)). Iran war live: Tehran closes some schools to save energy as shortages hit ([Al Jazeera](https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit)).
+Goolsbee cited services inflation and items that are tied to the artificial intelligence buildout as worrying areas ([CNBC](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)). Fed may need to get more aggressive if inflation worsens, Goolsbee says ([Reuters 1](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3)). The Fed’s tightening decision and hawkish language set the tone for next week’s roster of central bank meetings ([FT](https://www.ft.com/content/425d9200-943d-491e-8b6e-c7b38194a3c3)). BOJ Is Said to See Conditions for More Hikes After December Move ([BBG](https://www.bloomberg.com/news/articles/2026-12-11/boj-is-said-to-see-conditions-for-more-hikes-after-december-move)). BoE to hike rates to `4.25%` on December 17, majority view flips from hold ([Reuters 2](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ)).
 
 > [!info] [AI Reasoning]
-> * **Narrative change**: Reversal because US House action and Netanyahu ouster reduce prior Middle East war-risk premium.
-> * **Transmission / Market Read**: Commodity risk-premium channel tilts toward **lower Brent** and **narrower war-risk premium** as diplomatic openings surface.
-> * **Watchpoint / Confidence**: Iran response and new Israeli leader’s first formal talks with US over next 48 hours; Confidence: Medium due fragile diplomacy.
+> * **Narrative change**: Acceleration; BoE switches to hike and BOJ adds post-December guidance, broadening hawkish repricing beyond the Fed.
+> * **Transmission / Market Read**: Policy and capital-flow channels favor **long USD/Asia FX**, **higher UST yields**, and **short duration** in core rates.
+> * **Watchpoint / Confidence**: BOJ and BoE decisions next week plus Fed speakers; dovish surprises unwind the repricing. Confidence: Medium.
 
 ---
 
 ## 🌍 Global Radar
 
-### 📊 Economic Indicators
-- US racks up `$587 billion` deficit for first two months of fiscal 2027 ([Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg)).
-
 ### 🌐 Geopolitics & Policy
-- US, South Korea agree to resume nuclear submarine and fuel talks ([Al Jazeera](https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks)).
-- US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami ([SCMP](https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami)).
+
+- President Donald Trump said that in a conversation with Russian leader Vladimir Putin they finalized details of a `3,404-person` prisoner exchange with Ukraine ([CNBC](https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html)).
+- US trade chief accuses China, allies of distorting trade ahead of G20 summit ([SCMP](https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit)).
 
 ### 🛢️ Commodities
-- Texas Buys `$500 Million` of Gold Bars With Rainy Day Fund ([BBG](https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund)).
+
+- Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss ([Reuters](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI)).
+
+### 📈 Equities
+
+- Just three chip stocks account for the entire return in the benchmark index this year ([FT](https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938)).
+- A options trader placed a low probability bet that the VIX will make a record high in February ([CNBC](https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html)).
+- Stock futures steady as investors catch breath after Thursday selloff ([WSJ](https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2FIZUdBTm5CajdfWkxKSXRDT21nNzBVMmJ2bUQ4LUJuU0txZEVTNnB0ZjRGS3hXWDZ5b2tNY1hBRTAxM0Z2R0dtLWdXRGkxdDNaVkUyOGZxcS1uR0VaLTN3S0c0UzNHekpGX3NTeEgybXpab3Bsdm13Ym1xOEFJQmdPQ09yS2dOR3pNMXZSX1FKaC1qMnpiNFZsdDFWQ1RER3pZZVhB)).
 
 ---
 
@@ -81,37 +86,48 @@ No high-impact releases in the next 24 hours.
 ## 📚 Full Reading List
 
 - **BBG**
-  - [Taiwan, Korea Stocks Lead Tech Rout in Asia as AI Jitters Deepen](https://www.bloomberg.com/news/articles/2026-12-11/taiwan-korea-stocks-lead-tech-rout-in-asia-as-ai-jitters-deepen)
-  - [Dollar Set for Longest Weekly Run Since Trump 2024 Election Win](https://www.bloomberg.com/news/articles/2026-12-11/dollar-set-for-longest-weekly-run-since-trump-2024-election-win)
-  - [Japan’s Top Officials Warn Speculators After Yen Slips Past 161](https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected)
-  - [BOJ Releases Wage Survey Results That Support Further Rate Hikes](https://www.bloomberg.com/news/articles/2026-12-11/boj-releases-wage-survey-results-that-support-further-rate-hikes)
-  - [Yen Intervention Seen as Less Effective Amid Dollar Strength](https://www.bloomberg.com/news/articles/2026-12-11/yen-intervention-seen-as-less-effective-amid-dollar-strength)
-  - [Iron Ore Slumps to Three-Week Low on Weak China Steel Demand](https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand)
-  - [Texas Buys $500 Million of Gold Bars With Rainy Day Fund](https://www.bloomberg.com/news/articles/2026-12-11/texas-buys-500-million-of-gold-bars-with-rainy-day-fund)
-  - [Japan Stocks Sink as Higher Rate Prospects Hit AI Shares](https://www.bloomberg.com/news/articles/2026-12-11/japan-stocks-skid-as-fed-rate-outlook-dents-high-growth-ai-trade)
-  - [EM Stocks, Currencies Drop on Worries Over AI, Higher US Rates](https://www.bloomberg.com/news/articles/2026-12-11/em-stocks-currencies-drop-on-worries-over-ai-higher-us-rates)
+  - [BOJ Is Said to See Conditions for More Hikes After December Move](https://www.bloomberg.com/news/articles/2026-12-11/boj-is-said-to-see-conditions-for-more-hikes-after-december-move)
+  - [Airlines Surge, Energy Stocks Slide as Oil Prices Fall](https://www.bloomberg.com/news/articles/2026-12-11/energy-stocks-slide-airlines-rally-as-growth-concerns-hit-oil)
+  - [BOE Surveys Show Wages, Inflation Expectations Are Under Control](https://www.bloomberg.com/news/articles/2026-12-11/uk-wage-settlements-are-forecast-to-soften-boe-survey-shows)
+
 - **Reuters**
-  - [Stocks slide on AI financing worries; bonds and dollar gain](https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ)
-  - [Oil falls after US House vote to curb Iran war, Netanyahu ouster](https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l0S2Vsc1hiZ0xvaHA)
-  - [Israel's new leader offers Trump openings on Gaza, Iran diplomacy](https://news.google.com/rss/articles/CBMitAFBVV95cUxNLUtfUENJRExISEpGdzBLcjlVbUM5ZHN0bDhfMDNXX19GcW9pUEpqNEhUOXgyNHR1R054OS0xdzBmcFBRUU1tR2VSREJlazNIcDN2MFBTak9uREpyQ2JjY216TjBRZlZ6ZzVPRDFmdURPS01TN1BmMVU2eEFsOTZCT3FRVG0zN3hhemJCZWt2azJUUFlicWpjU0pmandoTGEzVVV6ZVVQOWxVUFljUFdtX0dIMTg)
-  - [US racks up $587 billion deficit for first two months of fiscal 2027](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg)
+  - [AI debt binge is starting to rattle credit markets](https://news.google.com/rss/articles/CBMipgFBVV95cUxNYnRwUExsamI2Y0Z4eXUtYUFwdzh3OEVrblhaellyUXZZWjlyQ295UThKSm5QdW1EQXlxM0lGOGRTMXBrNnhFRUxCUFFBY3lnSEdObGVBQUU4cmc3VzRLMmNLdnhJMllDdVk1cE9taFg1OERHMUZROUFzUFFZcG40azNDd3hFbzJHSFZxaXdxWHQyR2pORWVpNS1CRG9faUk1MWhMdWJn)
+  - [Fed may need to get more aggressive if inflation worsens, Goolsbee says](https://news.google.com/rss/articles/CBMisgFBVV95cUxOMkRhdGR6eTZoUlRXSW8yMUZlUjZEN3VFZVBWdl9JZkhVcFdvTUwwYXNOOE8zS1NPdk5pdmJBUGlzSzgzMGtKZGowMC00NUt3RkNqVFFFSmJ3WVc4bzhEX2J3dmlHQlYzM1lhV042VzVTZHBDVGd4SVRhNmMwQVlxckk4dTBKSHVEcmJVdHh4S0MzMEd4a1F4MHZmVmIwME0wLXNhODlaSThSejNFMm05MFB3)
+  - [BoE to hike rates to 4.25% on December 17, majority view flips from hold](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ)
+  - [Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss](https://news.google.com/rss/articles/CBMiqAFBVV95cUxOT3J5LWhXT01JekxvZlpHNC02VkpuS1pTTXBJbXR4Q0JnbDJyaVhiMk00X3Q3UGt4R3BpVmVaY3h6a2JrWUNnTG1MeFNkdzJSV0hucFVhM3Fhd1dHaEUydHRTajlRRVBfX0lGcTJUNWdCUkUxSkRiMUQzc0M3U0pqZU03QVV0ZUo2WHZzNEt3MnBFZnlGc1dNT2dNbnRsSXJoT3ZjaWdZQnI)
+  - [Brazil leading opposition to US energy, trade proposals at G20](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQMnV0RW9JTXRuSUVGYmZxbW11ZjI3QXpXc2dUME8waGV2Q0JsbW9KYzJXYUh5RldSZU16SmJtTzdtbm9pTHdhQlBPQlR5ZDJfZlBJWkQ2cEdKRFhGYWRZWlZyY3RfSVFGQzZlc2c1ak13eTNrSGhYLUJSdW5GVnJaaHdJQWRYLTlSRjRYck5leHpiRmp1c1N5QlBiTFRpVTVET3ctSElGQlh2dw)
+
 - **WSJ**
-  - [Asian Currencies Weaken as U.S. CPI Data Firms Rate-Hike Bets](https://news.google.com/rss/articles/CBMilAFBVV95cUxQM25LTVBReFJpYnBwQTdOcHFqLXB6REJtZVQ4UjVfZVB0RlJxakRqc1lwRTJUTHhxWFVKSGg3VFlTMGtUVEVpRThwUUs5M1VaM0Q2Y3FsdVI1WEkyNTZpQWRrdVZEQnVoUmVBdFZtZ09wM3AxdGp5Qm1LRlA0a3FUQ21lM01qbEUzb1ppcEdObTlhU3hT)
-  - [Oil Declines; Robust Supply Expectations Likely Offset Mideast Conflict](https://news.google.com/rss/articles/CBMiuwFBVV95cUxOZzZfa1ItOFRsM1A5a0Vfbkw2cjQ4Q2RIYkc4M2J0REFwR3VvOEhNdWVqSHNtalVVcWVodjh3ZVlPUWNmY18wR3JZdXppV3EweVhlQWVySGNUZ3NzRkxLNDhfQ3MtOTA3dVp1SV9zRnJnNDY1VlY0M1p6elFRYTNGZmUyTlkxV2pzNzB5c09oeFdkdjlmeFVpcnloMmI2WFg5NUY4TjZHMENjRExMR1l6a0pQc2tXcmpRc3J3)
-  - [Asian Markets Slide as Tech Selloff, Fed Concerns Weigh](https://news.google.com/rss/articles/CBMinwFBVV95cUxQX3k2QkctYU4zM1ZFdUVFblVueHpIbzFNbUE1ZENqdUFRV1lnM2VJMjdwbkZkcTNhVXlra2t6Rm1zYjlFT0dld1RnMUlGOEJUd2VLLUViekNaR2tiTFNhYVZ2Qm5jSW9KN05jdV81VDRyUmxqMHp6N0NCSFdCY2xmZUxoaUxNSUhCQ00zQkpzOXc1UWdTQkxSVlFlZV9ISVU)
+  - [Stock Futures Steady as Investors Catch Breath After Thursday Selloff](https://news.google.com/rss/articles/CBMipgFBVV95cUxNU2FIZUdBTm5CajdfWkxKSXRDT21nNzBVMmJ2bUQ4LUJuU0txZEVTNnB0ZjRGS3hXWDZ5b2tNY1hBRTAxM0Z2R0dtLWdXRGkxdDNaVkUyOGZxcS1uR0VaLTN3S0c0UzNHekpGX3NTeEgybXpab3Bsdm13Ym1xOEFJQmdPQ09yS2dOR3pNMXZSX1FKaC1qMnpiNFZsdDFWQ1RER3pZZVhB)
+
 - **FT**
-  - [Europe seeks to halt global US controls on AI hardware](https://www.ft.com/content/a7889d28-94bf-4cbd-a622-0c0516730ba8)
+  - [Oil tumbles to four-month low over Iran peace hopes](https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018)
+  - [Dude, where’s my Santa rally?](https://www.ft.com/content/37fd131b-aa5e-4ce3-923a-0e01fcc0209d)
+  - [US stocks recover after sell-off](https://www.ft.com/content/57c5e95a-0384-40ea-962c-c82fb2480faf)
+  - [Lonesome dove](https://www.ft.com/content/425d9200-943d-491e-8b6e-c7b38194a3c3)
+  - [Emerging markets aren’t what you think](https://www.ft.com/content/961e70ee-49ee-44bf-9d5c-062046b17938)
+
+- **CNBC**
+  - [Oil falls 6% as political shifts in the U.S. and Israel raise hopes of Iran war de-escalation](https://www.cnbc.com/2026/12/11/oil-price-today-wti-brent.html)
+  - [U.S. House advances resolution to halt Iran war as government shutdown looms](https://www.cnbc.com/2026/12/11/trump-iran-war-hormuz-oil.html)
+  - [Default risk: Private credit's $107 billion refinancing test looms as interest rates climb](https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html)
+  - [Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes](https://www.cnbc.com/2026/12/11/chicago-fed-president-goolsbee-worries-that-inflation-is-getting-worse.html)
+  - [Trump says Putin agreed to ‘Holiday Ceasefire’ in war on Ukraine](https://www.cnbc.com/2026/12/11/trump-putin-russia-ceasefire-ukraine.html)
+  - [On an otherwise quiet Friday for stocks, someone is buying 'Armageddon' calls on VIX](https://www.cnbc.com/2026/12/11/on-an-otherwise-quiet-friday-for-stocks-someone-is-buying-armageddon-calls-on-vix.html)
+
 - **SCMP**
-  - [Hong Kong stocks slide as turmoil in US equities underscores AI financing jitters](https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters)
-  - [US-China ties face new uncertainty as Trump and Xi prepare to meet in Miami](https://www.scmp.com/news/us/article/3377669/us-china-ties-face-new-uncertainty-trump-and-xi-prepare-meet-miami)
+  - [New Israel PM Eisenkot vows to turn page as Netanyahu urges protests](https://www.scmp.com/news/world/middle-east/article/3377789/new-israel-pm-eisenkot-vows-turn-page-netanyahu-urges-protests)
+  - [US trade chief accuses China, allies of distorting trade ahead of G20 summit](https://www.scmp.com/news/china/diplomacy/article/3377807/us-trade-chief-accuses-china-allies-distorting-trade-ahead-g20-summit)
+
 - **BBC**
-  - [Huang says Nvidia will overhaul chip sales model amid smuggling concerns](https://www.bbc.co.uk/news/articles/cmglr31p7w87o)
-- **Al Jazeera**
-  - [Nvidia’s Huang announces new safeguards to prevent chip transfers to China](https://www.aljazeera.com/economy/2026/12/11/nvidias-huang-announces-new-safeguards-to-prevent-chip-transfers-to-china)
-  - [Iran war live: Tehran closes some schools to save energy as shortages hit](https://www.aljazeera.com/news/liveblog/2026/12/11/iran-war-live-tehran-closes-some-schools-to-save-energy-as-shortages-hit)
-  - [US, South Korea agree to resume nuclear submarine and fuel talks](https://www.aljazeera.com/news/2026/12/11/us-south-korea-agree-to-resume-nuclear-submarine-and-fuel-talks)
-- **Caixin**
-  - [中国汽车年度出口首次突破千万辆 新能源汽车占比过半](https://news.google.com/rss/articles/CBMiZEFVX3lxTE0xSWd3c0VNQ3RvekV3anJzVEQyS2JLa0Q1NHlHSlJXOUMtanJjeGgwS3lzOE54MVRYWkEyb2NzeE9wdFRDR0h1dGNPa1UzcUhnQ0tkWkg2eU0tMGd6VUFnR3RCX18)
-  - [前10月光伏出口额增16.9% 连续三年下滑后首次转正](https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KMmFhQWJ2OGh1U2plMFJ5SXQzNC04UEtyRVMtVGRDQ1dneFZHc2ZONXN6ZVRkQWFURjRDc2UwZHdlakNQUlZQMVoyY2JfR3NrQndxSHFvMndYaWlER3lxZ3llYlI2eXc)
-- **Investing**
-  - [Asian currencies slide as dollar eyes seventh weekly gain; yen near four-month low](https://www.investing.com/news/forex-news/asian-currencies-slide-as-dollar-eyes-seventh-weekly-gain-yen-near-fourmonth-low-5080985)
+  - [Oil price falls to lowest since August on US-Iran war peace hopes](https://www.bbc.co.uk/news/articles/c3vg2qy2v857o)
+
+- **CNN**
+  - [Stock market sell-off extends globally as AI fears mount](https://news.google.com/rss/articles/CBMidEFVX3lxTE50QjY4eGR3amxNMFVnSzMwZ1F3QU9udGNJcXI5RFJycGd0RHhWbDNEeFN2WnJzTWRFWGNtdzVKVjdQYU81b0R6alNNZjdGOHZhUV9PUlFCWnVtemxMVmE0aTlsZ01xUDBjR29OeUhCaFZmRGRJ)
+  - [The market is starting to separate the AI winners from the losers](https://news.google.com/rss/articles/CBMiowFBVV95cUxQSkF0TVNxVUUzdnNzY3p1UUFIRVpyV1RLMjhzTk96X0RzR2dKTlZvZ3B3SnZpejRYMWd5eUlnUlpxaFVVYWExeE0tVGszWHJuWGs1V1ZEUGdNLWo4dDdhMl9zSFllc2l6OFFGajY0WEo3NTE4WVpLZjh3VldKUnNiZFU3SG9fcEplakdpUER0eW5ESGVscGdPaWc3ZloyZ1BPYWxR)
+
+- **CCTV**
+  - [读懂中央经济工作会议释放出的重磅信号](https://news.google.com/rss/articles/CBMieEFVX3lxTE92LVpHa1BPY0o2Z2x5dkZDYmNpaUdKOWxKTnp4dUZyanBtVEZIenRvU3pZdkluTkZJUmViaVZfb2VMZ0JNZmQ2Tll2VnRreGc0enp0NEdOS3kwWTQ3cExCYzJGdU4xSzRQek92bm9mdDY0LXhHOFNQNA)
+
+- **SP Global**
+  - [COMMODITIES 2027: Europe braces for Russian LNG ban amid winter supply crunch](https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUjh6MkNLcnp6ZnVTRTNOdjZ0d3FBOEpSVWpZakFEUXIxV1VDWjkyTElnSlR2Wm5RRFlJb3JibVlFZlN6b3M5VzZPUFNGVktmSjNtY1lmcGNScm0yY0ZFSlZvRUdmS01UdnRVZllaa1BrTDNERjI2U2pSUHNMd0swZ2VLX05sUDFKN1RxVldGQ2YtRnNvb2U5TEdOYXRCcGZtVzZ4Z255eHNBNnBYb3huUEpxOHpxRTRJR29DZDE2eDlnV2V1bTZBRVNVamxKcTJSOHhlclhvZlpWdGtfXzg0dEpR)

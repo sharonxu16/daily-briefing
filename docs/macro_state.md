@@ -1,25 +1,24 @@
-# Macro State — Last updated: 2026-12-11
+# Macro State — Last updated: 2026-12-12
 
 ## Active Narratives (max 4 — each line: **Name** — Status: New/Acceleration/Reversal/Confirmation/Fading/Resolved; why it matters; next trigger)
-- **Fed hawkish tightening and US rate path** — Status: Confirmation/Acceleration; dollar set for longest weekly run since Trump 2024 election win and Asian FX weakening; next trigger Fed speakers/PPI/retail sales.
-- **AI risk repricing and Nvidia safeguards** — Status: Acceleration; Nvidia sales-model overhaul and Taiwan/Korea/Hong Kong tech rout broaden de-rating; next trigger US chip-control legislation and Nvidia implementation details.
-- **BOJ tightening and yen intervention risk** — Status: Acceleration; yen past 161, officials warn, BOJ wage survey supports further hikes; next trigger BOJ December decision and MOF/FSA action.
-- **Middle East de-escalation and oil risk premium** — Status: Reversal; US House vote to curb Iran war and Netanyahu ouster lower commodity war premium; next trigger Iran response and new Israeli leader talks.
+- **Middle East de-escalation and oil risk premium** — Status: Acceleration; political shifts directly crashed Brent `7.1%` to a four-month low, feeding disinflation and risk-on rotation; next trigger Iran response and US House resolution final passage.
+- **Fed hawkish tightening and US rate path** — Status: Confirmation/Acceleration; Goolsbee warns officials may be behind on inflation and more aggressive action may be needed; next trigger Fed speakers and US inflation/retail sales.
+- **AI risk repricing and credit stress** — Status: Acceleration; AI financing fears now rattle credit with `$107 billion` private credit refinancing due 2027 even as equities pause; next trigger Nvidia implementation and US chip-control legislation.
+- **Global central bank hawkish repricing** — Status: Acceleration; BoE call flips to `4.25%` on Dec 17 and BOJ sees room for post-December hikes; next trigger BoE and BOJ decisions next week.
 
 ## Watchpoints (max 5 — concrete 24-72h triggers; remove resolved)
-- BOJ December decision; MOF/FSA intervention if USD/JPY stays above 161.
-- Nvidia chip-control legislation and Taiwan/Korea tech index stability.
-- Iran response to US House vote and Israel new leader formal diplomacy.
-- Trump-Xi Miami G20 meeting and trade truce implementation.
-- China onshore bond rally sustainability after CEWC policy easing.
+- Iran response to US House action and new Israeli PM diplomacy; any escalation would reverse the oil move.
+- BOJ and BoE decisions next week; dovish surprises would unwind the global hawkish rate repricing.
+- AI credit spreads and private credit refinancing headlines; widening stress confirms the AI credit-risk channel.
+- Fed speakers and any acknowledgment of tightening financial conditions from the AI selloff.
+- China CEWC implementation details and onshore bond rally sustainability.
 
 ## Open Questions (max 3 — only unresolved questions that affect positioning)
-- Will the Fed continue hiking into an AI-led tech rout without acknowledging financial conditions?
-- Will BOJ hike in December and can intervention stabilize yen amid broad dollar strength?
-- Will Middle East de-escalation hold and redirect risk premium lower for oil?
+- Will the Fed continue hiking into AI-related credit stress without acknowledging tighter financial conditions?
+- Will the BOJ hike in December and can policy guidance anchor dollar-yen without intervention?
+- Will Middle East de-escalation hold enough to keep energy inflation pressure low into year-end?
 
 ## Key Levels (max 5 — only with today's source citations; include asset and why the level matters)
-- USD/JPY above `161` prompted Japan official warnings, cited by [BBG](https://www.bloomberg.com/news/articles/2026-12-11/japan-s-mimura-warns-excessive-currency-moves-will-be-corrected).
-- US fiscal 2027 first two months deficit `$587 billion`, cited by [Reuters](https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZURmcHZ1MDZuMHBMVmpZbk5EYUFBaFF0eFBHRllYSzV0djBWM0lraUpPeXFfZUozZS0xZW1wQlEwdjBKSnVseGplTF9FbXI5YlFub0ItMm1UT1VHRWVsYS1kN25tRTZkNHVEdGIxV0o5em12dkhiN2ptX0JYLXFVTGpVUEUzSnNjTGNVSFd0dzFsazZDQm9TTE1LZE1tYTB2ZkhIVnpodGhSbDg) as fiscal risk.
-- Iron ore at three-week low on weak China steel demand, cited by [BBG](https://www.bloomberg.com/news/articles/2026-12-11/iron-ore-slumps-to-three-week-low-on-weak-china-steel-demand) as demand signal.
-- Hang Seng Index heading for two-week low, cited by [SCMP](https://www.scmp.com/business/china-business/article/3377666/hong-kong-stocks-slide-turmoil-us-equities-underscores-ai-financing-jitters) as Asia risk-off signal.
+- Brent crude four-month low after `7.1%` drop, cited by [FT](https://www.ft.com/content/ae1d8740-dca7-4230-ab81-7c242f0e7018), as the energy risk-premium anchor.
+- BoE expected rate of `4.25%` on December 17, cited by [Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxPZ0kzVE8yY1BjS05ub0FWSWNyN2t5dTNJclFaTlhSb3JRSWYyM1hQWlBLVUdLWHNENVBTRnVZMWFDRk95dWtiUGllLXJudHFvN3pwd2RRSWxvbFZMNW5QUE1kSWhfSm1Bd19oN1dnXzI5dHUwWmZROEE1Y21DM2xrV19JLXRZekdCYUlpTk1wMWlMLUJEOXhpZGRCWnlZQQ), as the UK rates repricing trigger.
+- Private credit `$107 billion` 2027 refinancing wall, cited by [CNBC](https://www.cnbc.com/2026/12/11/private-credit-refinancing-2027.html), as the AI-era credit stress marker.
